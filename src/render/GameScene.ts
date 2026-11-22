@@ -50,6 +50,7 @@ import { createWoodTexture } from "./marble/marbleWoodTexture";
 import { createMossRim } from "./nature/natureMoss";
 import { PieceGeometry } from "./PieceGeometry";
 import { getPresentedPieceTraits } from "./piecePresentation";
+import { TANIWHA_EVENT_DUR_SECS } from "./quake/quakeAftershocks";
 import { QUAKE_CELL_COLS } from "./quake/quakeMaterials";
 import { quakeCellColourIndex } from "./quake/quakePalette";
 import { createQuakePieceDetails } from "./quake/quakePieces";
@@ -131,6 +132,8 @@ export class GameScene {
   private readonly motionPivot: Group = new Group();
   private readonly tableContents: Group = new Group();
   private readonly quakeSceneMotion: QuakeSceneMotion;
+  private readonly taniwhaNotice: HTMLElement | null;
+  private taniwhaNoticeTO: ReturnType<typeof setTimeout> | null = null;
   private readonly bunkSceneMotion: BunkSceneMotion;
   private readonly reducedMotion: MediaQueryList;
   private lastFrameAt: number = 0;
@@ -218,6 +221,9 @@ export class GameScene {
       cvs.closest<HTMLElement>(".game-screen")?.querySelector<HTMLElement>(".bunk-cabin") ?? null;
     this.bunkSceneMotion = new BunkSceneMotion(this.motionPivot, this.pcs, bunkBackdrop);
     this.quakeSceneMotion = new QuakeSceneMotion(this.motionPivot, this.pcs);
+    this.taniwhaNotice =
+      cvs.closest<HTMLElement>(".game-screen")?.querySelector<HTMLElement>(".taniwha-notice") ??
+      null;
     this.reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     try {
       this.renderer = new WebGLRenderer({ canvas: cvs, antialias: true, alpha: true });
@@ -310,6 +316,7 @@ export class GameScene {
   dispose(): void {
     if (this.isDisposed) return;
     this.isDisposed = true;
+    this.resetQuakeEvents();
     this.resetSceneMotion();
     this.cleanup.dispose();
     this.scn.clear();
@@ -380,6 +387,29 @@ export class GameScene {
     this.layoutObjects();
   }
 
+  triggerTaniwhaEvent(): void {
+    if (this.isDisposed || this.activeTheme !== "quake") return;
+    this.quakeSceneMotion.triggerTaniwhaEvent();
+    if (this.taniwhaNoticeTO !== null) return;
+    if (this.taniwhaNotice) {
+      this.taniwhaNotice.style.animationDuration = `${TANIWHA_EVENT_DUR_SECS}s`;
+      this.taniwhaNotice.hidden = false;
+    }
+    this.taniwhaNoticeTO = setTimeout((): void => {
+      if (this.taniwhaNotice) this.taniwhaNotice.hidden = true;
+      this.taniwhaNoticeTO = null;
+    }, TANIWHA_EVENT_DUR_SECS * 1000);
+    this.isNeedRender = true;
+  }
+
+  resetQuakeEvents(): void {
+    this.quakeSceneMotion.reset();
+    if (this.taniwhaNoticeTO !== null) clearTimeout(this.taniwhaNoticeTO);
+    this.taniwhaNoticeTO = null;
+    if (this.taniwhaNotice) this.taniwhaNotice.hidden = true;
+    this.isNeedRender = true;
+  }
+
   getTheme(): ThemeId {
     return this.activeTheme;
   }
@@ -394,7 +424,7 @@ export class GameScene {
     const look: ThemeMaterials = this.themeMaterials[thm];
     this.activeTheme = thm;
     this.resetSceneMotion();
-    this.quakeSceneMotion.reset();
+    this.resetQuakeEvents();
     this.lastFrameAt = 0;
     this.winningHighlightMaterial.color.set(THEME_REG[thm].winHighlight);
     this.baseMesh.material = look.table;

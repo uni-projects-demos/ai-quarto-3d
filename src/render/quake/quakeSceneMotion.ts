@@ -16,6 +16,12 @@ export class QuakeSceneMotion {
 
   reset(): void {
     this.aftershocks.reset();
+    this.pivot.rotation.set(0, 0, 0);
+    for (const vw of this.pcs.values()) vw.group.rotation.set(0, 0, 0);
+  }
+
+  triggerTaniwhaEvent(): void {
+    this.aftershocks.triggerTaniwhaEvent();
   }
 
   step(secs: number): boolean {

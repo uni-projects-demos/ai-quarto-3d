@@ -2,16 +2,16 @@ import { getRandVal, selectStartCell, selectStartPiece } from "../../ai/opening"
 import { isResponseAI } from "../../ai/protocol";
 import {
   isQuakeLosingSelector,
-  QuakePenaltyTimer,
+  isTaniwhaSelection,
+  QuakeLootTimer,
   selectQuakeRemovalCell,
 } from "../../game/easterEgg";
 import { GAME_PIECES } from "../../game/pieces";
 import { CELL_COUNT, getWinLine, isBoardEmpty, isBoardFull, isValidCell } from "../../game/rules";
 import {
   type GameState,
-  getRedoTarget,
+  getHistoryTarget,
   getTurnPlayer,
-  getUndoTarget,
   type HistEvent,
   type HistEventType,
   type StepAI,
@@ -67,12 +67,15 @@ class GameController {
   private histStates: GameState[] = [];
   private histIdx: number = 0;
   private isReview: boolean = false;
-  private hoverPc: PcId | null = null;
+  private hoverPC: PcId | null = null;
   private isRiskEnabled: boolean = true;
-  private readonly quakePenalty = new QuakePenaltyTimer((): boolean => this.applyQuakePenalty());
+  private readonly quakeLoot = new QuakeLootTimer((): boolean => this.applyQuakeLoot());
 
   constructor(
-    private readonly scn: Pick<GameScene, "setState" | "getTheme">,
+    private readonly scn: Pick<
+      GameScene,
+      "setState" | "getTheme" | "triggerTaniwhaEvent" | "resetQuakeEvents"
+    >,
     private readonly els: Elements,
     private readonly onStart?: () => void,
   ) {
@@ -125,7 +128,7 @@ class GameController {
     this.isDisposed = true;
     this.isStarted = false;
     this.cancelAI();
-    this.quakePenalty.stop();
+    this.quakeLoot.stop();
     this.cleanup.dispose();
   }
 
@@ -139,8 +142,8 @@ class GameController {
 
   refreshTheme(): void {
     this.renderPendingPiece();
-    this.quakePenalty.stop();
-    this.scheduleQuakePenalty();
+    this.quakeLoot.stop();
+    this.scheduleQuakeLoot();
   }
 
   handlePieceClick(pc: PcId): void {
@@ -180,7 +183,7 @@ class GameController {
       this.isTurnUser(this.actTurn) &&
       this.rem.includes(pc);
 
-    this.hoverPc = isPreviewSelection ? pc : null;
+    this.hoverPC = isPreviewSelection ? pc : null;
     this.renderRisk();
 
     if (!isPreviewSelection || pc === null) {
@@ -193,7 +196,8 @@ class GameController {
   private readonly newGame: () => void = (): void => {
     if (!this.isStarted) return;
     this.cancelAI();
-    this.quakePenalty.stop();
+    this.quakeLoot.stop();
+    this.scn.resetQuakeEvents();
     this.isPauseAI = false;
     this.rnd = getRandVal();
     this.brd = Array(CELL_COUNT).fill(null);
@@ -207,7 +211,7 @@ class GameController {
     this.stepAI = null;
     this.nxtPieceAI = null;
     this.isReview = false;
-    this.hoverPc = null;
+    this.hoverPC = null;
     this.turnId = 0;
     this.histEvents = [];
     this.histStates = [];
@@ -245,7 +249,7 @@ class GameController {
   }
 
   private startTurn(): void {
-    this.quakePenalty.stop();
+    this.quakeLoot.stop();
     if (this.getTurnPlayer(this.actTurn) === "ai") {
       this.phase = "thinking";
       this.stepAI = this.pendingPiece === null ? "select-open" : "place";
@@ -259,7 +263,7 @@ class GameController {
     this.stepAI = null;
     this.nxtPieceAI = null;
     this.updateUI();
-    this.scheduleQuakePenalty();
+    this.scheduleQuakeLoot();
   }
 
   private turnScheduleAI(delayMS: number): void {
@@ -310,9 +314,21 @@ class GameController {
   }
 
   private passPiece(pc: PcId): void {
-    this.quakePenalty.stop();
+    this.quakeLoot.stop();
     const curPlayer: Turn = this.actTurn;
     const turnId: number = this.turnId;
+    const isTaniwha: boolean =
+      this.scn.getTheme() === "quake" &&
+      isTaniwhaSelection(this.histEvents[this.histIdx - 1], pc, curPlayer, turnId);
+
+    if (isTaniwha) {
+      this.hoverPC = null;
+      this.saveGameState(curPlayer, turnId, "taniwha");
+      this.updateUI();
+      this.scheduleQuakeLoot();
+      this.scn.triggerTaniwhaEvent();
+      return;
+    }
 
     this.rem = this.rem.filter((bitVal: PcId): boolean => bitVal !== pc);
     this.pendingPiece = pc;
@@ -376,7 +392,12 @@ class GameController {
   }
 
   private readonly togglePauseAI: () => void = (): void => {
-    if (this.isReview || this.phase !== "thinking" || this.getTurnPlayer(this.actTurn) !== "ai") {
+    if (
+      this.isReview ||
+      this.histIdx < this.histEvents.length ||
+      this.phase !== "thinking" ||
+      this.getTurnPlayer(this.actTurn) !== "ai"
+    ) {
       return;
     }
 
@@ -410,26 +431,20 @@ class GameController {
     this.postActiveReqAI();
   };
 
+  private historyTarget(dir: -1 | 1): number {
+    return getHistoryTarget(this.histIdx, this.histEvents.length, dir);
+  }
+
   private readonly undo: () => void = (): void => {
-    if (!this.isHistNav() || this.histIdx <= 0) return;
-    const tgt: number = getUndoTarget(
-      this.histEvents,
-      this.histIdx,
-      this.isReview,
-      (action: HistEvent): boolean => this.getTurnPlayer(action.curPlayer) === "ai",
-    );
-    this.restoreHist(tgt);
+    if (!this.isHistNav()) return;
+    const tgt = this.historyTarget(-1);
+    if (tgt !== this.histIdx) this.restoreHist(tgt);
   };
 
   private readonly redo: () => void = (): void => {
-    if (!this.isHistNav() || this.histIdx >= this.histEvents.length) return;
-    const tgt: number = getRedoTarget(
-      this.histEvents,
-      this.histIdx,
-      this.isReview,
-      (action: HistEvent): boolean => this.getTurnPlayer(action.curPlayer) === "ai",
-    );
-    this.restoreHist(tgt);
+    if (!this.isHistNav()) return;
+    const tgt = this.historyTarget(1);
+    if (tgt !== this.histIdx) this.restoreHist(tgt);
   };
 
   private readonly onWorkerMsg = (evt: MessageEvent<unknown>): void => {
@@ -513,7 +528,7 @@ class GameController {
       this.updateUI();
     }
     this.saveGameState(curPlayer, turnId, "place");
-    this.scheduleQuakePenalty();
+    this.scheduleQuakeLoot();
   }
 
   private recoverFB(): void {
@@ -548,7 +563,7 @@ class GameController {
   }
 
   private gameFinn(curTurn: Turn | "draw"): void {
-    this.quakePenalty.stop();
+    this.quakeLoot.stop();
     this.cancelAI();
     this.winner = curTurn;
     this.phase = "finished";
@@ -569,24 +584,25 @@ class GameController {
     this.pendRecoverAI = false;
   }
 
-  private canApplyQuakePenalty(): boolean {
+  private canApplyQuakeLoot(): boolean {
     return (
       this.isStarted &&
       !this.isReview &&
       this.scn.getTheme() === "quake" &&
       this.phase === "select" &&
-      this.getTurnPlayer(this.actTurn) === "human"
+      this.getTurnPlayer(this.actTurn) === "human" &&
+      this.histIdx === this.histEvents.length
     );
   }
 
-  private scheduleQuakePenalty(): void {
-    if (this.canApplyQuakePenalty() && isQuakeLosingSelector(this.brd, this.rem)) {
-      this.quakePenalty.start();
+  private scheduleQuakeLoot(): void {
+    if (this.canApplyQuakeLoot() && isQuakeLosingSelector(this.brd, this.rem)) {
+      this.quakeLoot.start();
     }
   }
 
-  private applyQuakePenalty(): boolean {
-    if (!this.canApplyQuakePenalty()) return false;
+  private applyQuakeLoot(): boolean {
+    if (!this.canApplyQuakeLoot()) return false;
     const cell: number | null = selectQuakeRemovalCell(this.brd, this.rem);
     if (cell === null) return false;
     const pc: Cell | undefined = this.brd[cell];
@@ -595,11 +611,11 @@ class GameController {
     this.brd[cell] = null;
     this.rem.push(pc);
     this.rem.sort((left: PcId, right: PcId): number => left - right);
-    this.hoverPc = null;
-    this.saveGameState(this.actTurn, this.turnId, "quake");
+    this.hoverPC = null;
+    this.saveGameState(this.actTurn, this.turnId, "quake", pc);
     this.updateUI();
 
-    return this.canApplyQuakePenalty() && this.brd.some((piece: Cell): boolean => piece !== null);
+    return this.canApplyQuakeLoot() && this.brd.some((piece: Cell): boolean => piece !== null);
   }
 
   private captureGameState(copy = true): GameState {
@@ -616,13 +632,23 @@ class GameController {
     };
   }
 
-  private saveGameState(curPlayer: Turn, turnId: number, eventType: HistEventType): void {
+  private saveGameState(
+    curPlayer: Turn,
+    turnId: number,
+    eventType: HistEventType,
+    returnedPiece?: PcId,
+  ): void {
     if (this.histIdx < this.histEvents.length) {
       this.histEvents.splice(this.histIdx);
       this.histStates.splice(this.histIdx + 1);
     }
 
-    this.histEvents.push({ curPlayer, eventType, turnId });
+    this.histEvents.push({
+      curPlayer,
+      eventType,
+      turnId,
+      ...(returnedPiece === undefined ? {} : { returnedPiece }),
+    });
     this.histStates.push(this.captureGameState());
     this.histIdx = this.histEvents.length;
     this.updateHistControl();
@@ -634,7 +660,8 @@ class GameController {
     if (snapshot === undefined) return;
 
     this.cancelAI();
-    this.quakePenalty.stop();
+    this.quakeLoot.stop();
+    this.scn.resetQuakeEvents();
 
     this.brd = [...snapshot.board];
     this.rem = [...snapshot.remaining];
@@ -646,14 +673,17 @@ class GameController {
     this.stepAI = snapshot.stepAI;
     this.nxtPieceAI = snapshot.nxtPieceAI;
     this.histIdx = tgt;
+    this.hoverPC = null;
 
+    this.isReview = this.phase === "finished";
     const isAIState: boolean =
       !this.isReview && this.phase === "thinking" && this.getTurnPlayer(this.actTurn) === "ai";
-    this.isPauseAI = isAIState;
+    const atLatest: boolean = this.histIdx === this.histEvents.length;
+    this.isPauseAI = isAIState && !atLatest;
     this.updateUI();
-    this.scheduleQuakePenalty();
+    if (atLatest) this.scheduleQuakeLoot();
 
-    if (isAIState) {
+    if (isAIState && atLatest) {
       const delayMS: number =
         this.stepAI === "select-open" ? 400 : this.stepAI === "select" ? 520 : 650;
       this.turnScheduleAI(delayMS);
@@ -661,18 +691,12 @@ class GameController {
   }
 
   private isHistNav(): boolean {
-    return (
-      this.isStarted &&
-      (this.isReview ||
-        this.phase !== "thinking" ||
-        this.getTurnPlayer(this.actTurn) !== "ai" ||
-        this.isPauseAI)
-    );
+    return this.isStarted;
   }
 
   private readonly toggleRisk: () => void = (): void => {
     this.isRiskEnabled = !this.isRiskEnabled;
-    if (!this.isRiskEnabled) this.hoverPc = null;
+    if (!this.isRiskEnabled) this.hoverPC = null;
     this.renderRisk();
   };
 
@@ -683,10 +707,11 @@ class GameController {
       isReview: this.isReview,
       isPauseAI: this.isPauseAI,
       isRiskEnabled: this.isRiskEnabled,
-      hoveredPiece: this.hoverPc,
+      hoveredPiece: this.hoverPC,
       histIdx: this.histIdx,
       histLength: this.histEvents.length,
-      canNavigate: this.isHistNav(),
+      canUndo: this.isHistNav() && this.historyTarget(-1) !== this.histIdx,
+      canRedo: this.isHistNav() && this.historyTarget(1) !== this.histIdx,
       gameMode: this.gameMode(),
       diffByTurn: { player1: this.turnDiff("player1"), player2: this.turnDiff("player2") },
       theme: this.scn.getTheme(),

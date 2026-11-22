@@ -1,54 +1,16 @@
 import type { Cell, GameMode, Participant, PcId, Phase, Turn } from "./types";
 
-export type HistEventType = "place" | "select" | "quake";
+export type HistEventType = "place" | "select" | "quake" | "taniwha";
 
 export interface HistEvent {
   readonly curPlayer: Turn;
   readonly eventType: HistEventType;
   readonly turnId: number;
+  readonly returnedPiece?: PcId;
 }
 
-function isTurnEvent(left: HistEvent, right: HistEvent): boolean {
-  return left.curPlayer === right.curPlayer && left.turnId === right.turnId;
-}
-
-function histTarget(
-  histEvents: readonly HistEvent[],
-  idx: number,
-  dir: -1 | 1,
-  isAtomic: boolean,
-  isEntireTurn: (action: HistEvent) => boolean,
-): number {
-  let tgt: number = idx + dir;
-  const action: HistEvent | undefined = histEvents[dir < 0 ? tgt : idx];
-  if (isAtomic || action === undefined || !isEntireTurn(action)) return tgt;
-
-  while (tgt > 0 && tgt < histEvents.length) {
-    const adj: HistEvent | undefined = histEvents[dir < 0 ? tgt - 1 : tgt];
-    if (adj === undefined || !isTurnEvent(adj, action)) break;
-    tgt += dir;
-  }
-  return tgt;
-}
-
-export function getUndoTarget(
-  histEvents: readonly HistEvent[],
-  idx: number,
-  isAtomic: boolean,
-  isEntireTurn: (action: HistEvent) => boolean,
-): number {
-  return idx <= 0 ? 0 : histTarget(histEvents, idx, -1, isAtomic, isEntireTurn);
-}
-
-export function getRedoTarget(
-  histEvents: readonly HistEvent[],
-  idx: number,
-  isAtomic: boolean,
-  isEntireTurn: (action: HistEvent) => boolean,
-): number {
-  return idx >= histEvents.length
-    ? histEvents.length
-    : histTarget(histEvents, idx, 1, isAtomic, isEntireTurn);
+export function getHistoryTarget(idx: number, length: number, direction: -1 | 1): number {
+  return Math.min(length, Math.max(0, idx + direction));
 }
 
 export type StepAI = "select-open" | "place" | "select" | null;

@@ -1,7 +1,22 @@
 import { BOARD_WIN_LINES, sumWinCells, TRAIT_MASK } from "./rules";
-import type { Cell, PcId } from "./types";
+import type { HistEvent } from "./state";
+import type { Cell, PcId, Turn } from "./types";
 
-export const QUAKE_PENALTY_INTERVAL_MS = 30_000;
+export const QUAKE_LOOT_INTERVAL_MS = 10_000;
+
+export function isTaniwhaSelection(
+  preceding: HistEvent | undefined,
+  selected: PcId,
+  player: Turn,
+  turnId: number,
+): boolean {
+  return (
+    preceding?.eventType === "quake" &&
+    preceding.returnedPiece === selected &&
+    preceding.curPlayer === player &&
+    preceding.turnId === turnId
+  );
+}
 
 export function isQuakeLosingSelector(board: readonly Cell[], available: readonly PcId[]): boolean {
   return available.some((pc: PcId): boolean => sumWinCells(board, pc) > 0);
@@ -47,14 +62,14 @@ export function selectQuakeRemovalCell(
   return bestCell;
 }
 
-export class QuakePenaltyTimer {
+export class QuakeLootTimer {
   private timeout: ReturnType<typeof setTimeout> | null = null;
 
   constructor(private readonly onExpiry: () => boolean) {}
 
   start(): void {
     if (this.timeout !== null) return;
-    this.timeout = setTimeout(this.onTick, QUAKE_PENALTY_INTERVAL_MS);
+    this.timeout = setTimeout(this.onTick, QUAKE_LOOT_INTERVAL_MS);
   }
 
   stop(): void {

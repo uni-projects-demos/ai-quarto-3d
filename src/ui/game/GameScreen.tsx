@@ -28,6 +28,9 @@ export function GameScreen(): JSX.Element {
     >
       <SceneBackdrop />
       <canvas id="game-canvas" />
+      <div className="taniwha-notice" data-i18n="status.taniwhaEvent" hidden>
+        Taniwha event
+      </div>
       <div id="game-status" className="game-status" role="status" aria-live="polite" hidden>
         <span id="status-dots" className="status-dots" hidden aria-hidden="true">
           <span />

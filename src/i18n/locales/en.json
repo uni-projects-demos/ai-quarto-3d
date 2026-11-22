@@ -49,6 +49,7 @@
   },
   "status": {
     "loading": "Gameplay status...",
+    "taniwhaEvent": "Taniwha!",
     "pausedAI": "{{player}} is paused...",
     "placingAI": "{{player}} is playing - placing piece on the board...",
     "placingUser": "{{player}} is playing - Place selected piece on board...",

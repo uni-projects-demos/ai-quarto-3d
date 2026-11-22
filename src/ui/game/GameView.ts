@@ -38,7 +38,8 @@ export interface GameViewState extends GameState {
   readonly hoveredPiece: PcId | null;
   readonly histIdx: number;
   readonly histLength: number;
-  readonly canNavigate: boolean;
+  readonly canUndo: boolean;
+  readonly canRedo: boolean;
   readonly gameMode: GameMode;
   readonly diffByTurn: Readonly<Record<Turn, Difficulty>>;
   readonly theme: ThemeId;
@@ -50,9 +51,8 @@ export class GameView {
   constructor(private readonly els: Elements) {}
 
   updateHistControl(st: GameViewState): void {
-    const canNavigate: boolean = st.canNavigate;
-    this.els.undo.disabled = !canNavigate || st.histIdx <= 0;
-    this.els.redo.disabled = !canNavigate || st.histIdx >= st.histLength;
+    this.els.undo.disabled = !st.canUndo;
+    this.els.redo.disabled = !st.canRedo;
 
     const undoLbl: string = translate("controls.undo");
     controlLabel(this.els.undo, undoLbl);
@@ -73,7 +73,7 @@ export class GameView {
     this.els.status.classList.toggle("is-ai", isTurnAI);
     this.els.status.classList.toggle("is-paused", isTurnAI && st.isPauseAI);
     this.els.statusDots.hidden = !isTurnAI;
-    this.els.pauseToggleAI.hidden = !isTurnAI;
+    this.els.pauseToggleAI.hidden = !isTurnAI || st.histIdx < st.histLength;
 
     const pauseControlLabel: string = translate(
       st.isPauseAI ? "controls.resumeAI" : "controls.pauseAI",
