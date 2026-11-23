@@ -71,6 +71,8 @@ const BOARD_ROTATION: number = Math.PI / 4;
 const BOARD_ROTATION_COS: number = Math.cos(BOARD_ROTATION);
 const BOARD_ROTATION_SIN: number = Math.sin(BOARD_ROTATION);
 const MOBILE_ASPECT: number = 0.92;
+const MOBILE_ROOM_TABLE_ZOOM: number = 0.92;
+const MOBILE_ROOM_TABLE_TARGET_DROP: number = 0.75;
 const VIEW_POLAR_ANGLE: number = 1.25 + MathUtils.degToRad(10);
 const BASE_Y: number = -0.11;
 const TABLE_RADIUS: number = 12;
@@ -210,6 +212,7 @@ export class GameScene {
   private hovered: InteractiveRef | null = null;
   private winCells: ReadonlySet<number> = new Set<number>();
   private isMobileLayout: boolean = false;
+  private isMobileRoomTableFramed: boolean = false;
   private isSized: boolean = false;
   private readonly resizeObs: ResizeObserver;
 
@@ -500,6 +503,7 @@ export class GameScene {
       isFlogsta ? 0xfff4de : isQuake ? 0xe3e6ed : isBunk ? 0xe1f3f2 : 0xffddb1,
     );
     this.dirLight.intensity = isFlogsta ? 3 : isQuake ? 3.25 : isBunk ? 3.55 : 4.8;
+    this.updateMobileRoomTableFraming();
     this.updateHighlights();
   }
 
@@ -907,6 +911,22 @@ export class GameScene {
     else if (ref?.type === "piece") this.cbs.onPieceClick(ref.id);
   };
 
+  private updateMobileRoomTableFraming(): void {
+    const needsFraming: boolean =
+      this.isMobileLayout && (this.activeTheme === "flogsta" || this.activeTheme === "victorian");
+    if (needsFraming === this.isMobileRoomTableFramed) return;
+
+    const offset: Vector3 = this.camera.position.clone().sub(this.controls.target);
+    offset.multiplyScalar(needsFraming ? MOBILE_ROOM_TABLE_ZOOM : 1 / MOBILE_ROOM_TABLE_ZOOM);
+    this.controls.target.y += needsFraming
+      ? -MOBILE_ROOM_TABLE_TARGET_DROP
+      : MOBILE_ROOM_TABLE_TARGET_DROP;
+    this.camera.position.copy(this.controls.target).add(offset);
+    this.isMobileRoomTableFramed = needsFraming;
+    this.controls.update();
+    this.isNeedRender = true;
+  }
+
   private readonly resize: () => void = (): void => {
     if (this.isDisposed) return;
     const cvs: HTMLCanvasElement = this.renderer.domElement;
@@ -944,8 +964,10 @@ export class GameScene {
       ofs.setFromSphericalCoords(ofs.length(), VIEW_POLAR_ANGLE, 0);
       this.camera.position.copy(this.controls.target).add(ofs);
       this.layoutObjects();
+      this.isMobileRoomTableFramed = false;
     }
 
+    this.updateMobileRoomTableFraming();
     this.isSized = true;
     this.camera.updateProjectionMatrix();
     this.controls.update();

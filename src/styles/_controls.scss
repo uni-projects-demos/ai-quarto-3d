@@ -96,6 +96,7 @@ button {
 }
 
 .game-controls {
+  scroll-margin-top: 12px;
   --control-lit-accent: var(--settings-ink);
   padding-bottom: 16px;
   border-bottom: 1px solid var(--line);

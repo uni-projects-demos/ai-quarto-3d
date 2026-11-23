@@ -94,6 +94,7 @@ function HistIcon({ dir }: { dir: "undo" | "redo" }): JSX.Element {
 export function GameControls(): JSX.Element {
   return (
     <section
+      id="game-settings"
       className="game-controls"
       aria-label="Game controls"
       data-i18n-aria-label="a11y.gameControls"

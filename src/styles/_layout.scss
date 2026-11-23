@@ -27,12 +27,16 @@
 @media (max-width: $tablet-breakpoint) {
   #app {
     width: min(100% - 18px, 820px);
-    padding: 9px 0;
+    padding: 9px 0 calc(24px + env(safe-area-inset-bottom, 0px));
   }
   .game-layout {
     grid-template-columns: 1fr;
     height: auto;
     max-height: none;
     min-height: auto;
+  }
+
+  .game-info {
+    overflow: visible;
   }
 }

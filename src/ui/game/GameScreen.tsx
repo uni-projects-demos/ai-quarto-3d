@@ -28,6 +28,19 @@ export function GameScreen(): JSX.Element {
     >
       <SceneBackdrop />
       <canvas id="game-canvas" />
+      <a
+        className="settings-jump"
+        href="#game-settings"
+        aria-label="Game controls"
+        title="Game controls"
+        data-i18n-aria-label="a11y.gameControls"
+        data-i18n-title="a11y.gameControls"
+      >
+        <span data-i18n="a11y.gameControls">{translate("a11y.gameControls")}</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 3v11m-4-4 4 4 4-4M5 18h14" />
+        </svg>
+      </a>
       <div className="taniwha-notice" data-i18n="status.taniwhaEvent" hidden>
         Taniwha event
       </div>
