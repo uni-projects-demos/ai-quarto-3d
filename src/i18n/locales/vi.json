@@ -57,7 +57,8 @@
     "gameWon": "{{player}} thắng - đường thắng được tô sáng",
     "selectingAI": "{{player}} đang chơi - chọn một quân cho {{opponent}}...",
     "selectUser": "{{player}} đang chơi - Chọn một quân cho {{opponent}}...",
-    "selectUserYou": "Bạn đang chơi - Chọn một quân cho {{opponent}}..."
+    "selectUserYou": "Bạn đang chơi - Chọn một quân cho {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Quân đang chơi",
@@ -72,7 +73,11 @@
     "solid": "đặc",
     "hollow": "rỗng",
     "green": "Xanh lá",
-    "white": "Trắng"
+    "white": "Trắng",
+    "blue": "xanh dương",
+    "yellow": "vàng",
+    "dark": "đậm",
+    "light": "nhạt"
   },
   "board": {
     "binary": "Bàn nhị phân",
@@ -120,6 +125,8 @@
     "playTheme": "Chơi với {{theme}}",
     "loadError": "Chủ đề không khả dụng.",
     "loading": "Đang tải chủ đề...",
-    "empty": "Không có chủ đề khả dụng."
+    "empty": "Không có chủ đề khả dụng.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

@@ -57,7 +57,8 @@
     "gameWon": "{{player}} awangudde - olunyiriri lw'okuwangula lulagiddwa",
     "selectingAI": "{{player}} azannya - alonda ekitundu kya {{opponent}}...",
     "selectUser": "{{player}} azannya - Londa ekitundu kya {{opponent}}...",
-    "selectUserYou": "Ggwe ozannya - Londa ekitundu kya {{opponent}}..."
+    "selectUserYou": "Ggwe ozannya - Londa ekitundu kya {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Ekitundu mu muzannyo",
@@ -72,7 +73,11 @@
     "solid": "kijjuvu",
     "hollow": "kirimu ekituli",
     "green": "Kiragala",
-    "white": "Njeru"
+    "white": "Njeru",
+    "blue": "bbululu",
+    "yellow": "kyenvu",
+    "dark": "ekizikivu",
+    "light": "ekitangaavu"
   },
   "board": {
     "binary": "Olubaawo lwa binary",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Teekako akabi k'okulonda"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Zannya Quarto, omuzannyo gwa 3D ku lubaawo ogukozesa AI. Zannya n'omuntu omulala oba AI, oba laba AI ng'ezannya ne AI, ku mitendera esatu egy'obuzibu.",
+    "ogDescription": "Zannya Quarto, omuzannyo gwa 3D ku lubaawo ogukozesa AI. Zannya n'omuntu omulala oba AI, oba laba AI ng'ezannya ne AI, ku mitendera esatu egy'obuzibu."
   },
   "language": {
     "label": "Olulimi",
@@ -120,6 +125,8 @@
     "playTheme": "Zannya ne {{theme}}",
     "loadError": "Omulamwa teguliwo.",
     "loading": "Emitwe gy’ensonga gitikkibwa...",
-    "empty": "Tewali miramwa giriwo."
+    "empty": "Tewali miramwa giriwo.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

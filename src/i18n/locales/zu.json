@@ -57,7 +57,8 @@
     "gameWon": "{{player}} uwinile - umugqa wokuwina ugqanyisiwe",
     "selectingAI": "{{player}} uyadlala - ukhetha ucezu luka-{{opponent}}...",
     "selectUser": "{{player}} uyadlala - Khetha ucezu luka-{{opponent}}...",
-    "selectUserYou": "Uyadlala - Khetha ucezu luka-{{opponent}}..."
+    "selectUserYou": "Uyadlala - Khetha ucezu luka-{{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Ucezu oludlalwayo",
@@ -72,7 +73,11 @@
     "solid": "qinile",
     "hollow": "ingenalutho ngaphakathi",
     "green": "Luhlaza",
-    "white": "Mhlophe"
+    "white": "Mhlophe",
+    "blue": "luhlaza okwesibhakabhaka",
+    "yellow": "phuzi",
+    "dark": "mnyama",
+    "light": "khanyayo"
   },
   "board": {
     "binary": "Ibhodi le-binary",
@@ -120,6 +125,8 @@
     "playTheme": "Dlala nge-{{theme}}",
     "loadError": "Itimu ayitholakali.",
     "loading": "Kulayishwa izingqikithi...",
-    "empty": "Azikho izingqikithi ezitholakalayo."
+    "empty": "Azikho izingqikithi ezitholakalayo.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

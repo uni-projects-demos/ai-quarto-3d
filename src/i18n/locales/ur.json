@@ -57,7 +57,8 @@
     "gameWon": "{{player}} جیت گیا - جیتنے والی لائن نمایاں ہے",
     "selectingAI": "{{player}} کھیل رہا ہے - {{opponent}} کے لیے مہرہ منتخب کر رہا ہے...",
     "selectUser": "{{player}} کھیل رہا ہے - {{opponent}} کے لیے مہرہ منتخب کریں...",
-    "selectUserYou": "آپ کھیل رہے ہیں - {{opponent}} کے لیے مہرہ منتخب کریں..."
+    "selectUserYou": "آپ کھیل رہے ہیں - {{opponent}} کے لیے مہرہ منتخب کریں...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "کھیل میں مہرہ",
@@ -72,7 +73,11 @@
     "solid": "ٹھوس",
     "hollow": "کھوکھلا",
     "green": "سبز",
-    "white": "سفید"
+    "white": "سفید",
+    "blue": "نیلا",
+    "yellow": "پیلا",
+    "dark": "گہرا",
+    "light": "ہلکا"
   },
   "board": {
     "binary": "بائنری بورڈ",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} تھیم کے ساتھ کھیلیں",
     "loadError": "تھیم دستیاب نہیں ہے۔",
     "loading": "تھیم لوڈ ہو رہی ہیں...",
-    "empty": "کوئی تھیم دستیاب نہیں ہے۔"
+    "empty": "کوئی تھیم دستیاب نہیں ہے۔",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

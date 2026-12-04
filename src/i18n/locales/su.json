@@ -57,7 +57,8 @@
     "gameWon": "{{player}} meunang - garis meunang disorot",
     "selectingAI": "{{player}} keur maén - milih buah pikeun {{opponent}}...",
     "selectUser": "{{player}} keur maén - Pilih buah pikeun {{opponent}}...",
-    "selectUserYou": "Anjeun keur maén - Pilih buah pikeun {{opponent}}..."
+    "selectUserYou": "Anjeun keur maén - Pilih buah pikeun {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Buah dina kaulinan",
@@ -72,7 +73,11 @@
     "solid": "padet",
     "hollow": "kerung",
     "green": "Héjo",
-    "white": "Bodas"
+    "white": "Bodas",
+    "blue": "biru",
+    "yellow": "konéng",
+    "dark": "poék",
+    "light": "caang"
   },
   "board": {
     "binary": "Papan binér",
@@ -120,6 +125,8 @@
     "playTheme": "Maén nganggo {{theme}}",
     "loadError": "Téma teu sayogi.",
     "loading": "Ngamuat téma...",
-    "empty": "Teu aya téma anu sayogi."
+    "empty": "Teu aya téma anu sayogi.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

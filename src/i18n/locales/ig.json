@@ -57,7 +57,8 @@
     "gameWon": "{{player}} meriri - e gosipụtara ahịrị mmeri",
     "selectingAI": "{{player}} na-egwu - na-ahọrọ ibe maka {{opponent}}...",
     "selectUser": "{{player}} na-egwu - Họrọ ibe maka {{opponent}}...",
-    "selectUserYou": "Ị na-egwu - Họrọ ibe maka {{opponent}}..."
+    "selectUserYou": "Ị na-egwu - Họrọ ibe maka {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Ibe dị n'egwuregwu",
@@ -72,7 +73,11 @@
     "solid": "siri ike",
     "hollow": "oghere",
     "green": "Akwụkwọ ndụ akwụkwọ ndụ",
-    "white": "Ọcha"
+    "white": "Ọcha",
+    "blue": "acha anụnụ anụnụ",
+    "yellow": "edo edo",
+    "dark": "gbara ọchịchịrị",
+    "light": "dị ọkụ"
   },
   "board": {
     "binary": "Bọdụ binary",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Gbanye ihe ize ndụ nhọrọ"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Gwuo Quarto, egwuregwu bọọdụ atụmatụ 3D nwere ọgụgụ isi arụrụ arụ. Gwuo megide onye ọzọ ma ọ bụ AI, ma ọ bụ lee AI ka ọ na-egwu megide AI, nwere ọkwa isi ike atọ.",
+    "ogDescription": "Gwuo Quarto, egwuregwu bọọdụ atụmatụ 3D nwere ọgụgụ isi arụrụ arụ. Gwuo megide onye ọzọ ma ọ bụ AI, ma ọ bụ lee AI ka ọ na-egwu megide AI, nwere ọkwa isi ike atọ."
   },
   "language": {
     "label": "Asụsụ",
@@ -120,6 +125,8 @@
     "playTheme": "Jiri {{theme}} gwuo egwu",
     "loadError": "Isiokwu adịghị.",
     "loading": "Na-ebudata isiokwu...",
-    "empty": "Isiokwu ọ bụla adịghị."
+    "empty": "Isiokwu ọ bụla adịghị.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

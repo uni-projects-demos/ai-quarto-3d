@@ -57,7 +57,8 @@
     "gameWon": "{{player}} vinnur - vinningslína auðkennd",
     "selectingAI": "{{player}} spilar - velur kubb fyrir {{opponent}}...",
     "selectUser": "{{player}} spilar - Veldu kubb fyrir {{opponent}}...",
-    "selectUserYou": "Þú spilar - Veldu kubb fyrir {{opponent}}..."
+    "selectUserYou": "Þú spilar - Veldu kubb fyrir {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Kubbur í leik",
@@ -72,7 +73,11 @@
     "solid": "heill",
     "hollow": "holur",
     "green": "Grænn",
-    "white": "Hvítur"
+    "white": "Hvítur",
+    "blue": "blátt",
+    "yellow": "gult",
+    "dark": "dökkt",
+    "light": "ljóst"
   },
   "board": {
     "binary": "Tvíundarborð",
@@ -120,6 +125,8 @@
     "playTheme": "Spila með {{theme}}",
     "loadError": "Þema er ekki tiltækt.",
     "loading": "Hleð inn þemum...",
-    "empty": "Engin þemu eru tiltæk."
+    "empty": "Engin þemu eru tiltæk.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

@@ -57,7 +57,8 @@
     "gameWon": "Bhuaigh {{player}} - tá an líne bhuaiteach aibhsithe",
     "selectingAI": "Tá {{player}} ag imirt - ag roghnú píosa do {{opponent}}...",
     "selectUser": "Tá {{player}} ag imirt - Roghnaigh píosa do {{opponent}}...",
-    "selectUserYou": "Tá tú ag imirt - Roghnaigh píosa do {{opponent}}..."
+    "selectUserYou": "Tá tú ag imirt - Roghnaigh píosa do {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Píosa i mbun imeartha",
@@ -72,7 +73,11 @@
     "solid": "soladach",
     "hollow": "log",
     "green": "Glas",
-    "white": "Bán"
+    "white": "Bán",
+    "blue": "gorm",
+    "yellow": "buí",
+    "dark": "dorcha",
+    "light": "éadrom"
   },
   "board": {
     "binary": "Clár dénártha",
@@ -120,6 +125,8 @@
     "playTheme": "Imir le {{theme}}",
     "loadError": "Níl an téama ar fáil.",
     "loading": "Téamaí á lódáil...",
-    "empty": "Níl téamaí ar fáil."
+    "empty": "Níl téamaí ar fáil.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

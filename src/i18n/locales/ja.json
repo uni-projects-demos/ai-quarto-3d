@@ -57,7 +57,8 @@
     "gameWon": "{{player}} の勝利 - 勝利ラインを強調表示",
     "selectingAI": "{{player}} がプレイ中 - {{opponent}} 用の駒を選択しています...",
     "selectUser": "{{player}} がプレイ中 - {{opponent}} 用の駒を選んでください...",
-    "selectUserYou": "あなたの番です - {{opponent}} 用の駒を選んでください..."
+    "selectUserYou": "あなたの番です - {{opponent}} 用の駒を選んでください...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "プレイ中の駒",
@@ -72,7 +73,11 @@
     "solid": "中実",
     "hollow": "中空",
     "green": "緑",
-    "white": "白"
+    "white": "白",
+    "blue": "青",
+    "yellow": "黄色",
+    "dark": "暗色",
+    "light": "明色"
   },
   "board": {
     "binary": "バイナリボード",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}}でプレイ",
     "loadError": "テーマを利用できません。",
     "loading": "テーマを読み込み中...",
-    "empty": "利用できるテーマがありません。"
+    "empty": "利用できるテーマがありません。",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

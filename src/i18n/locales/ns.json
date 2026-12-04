@@ -57,7 +57,8 @@
     "gameWon": "{{player}} o fentše - mothaladi wa phenyo o gateletšwe",
     "selectingAI": "{{player}} o a bapala - o kgetha seripana sa {{opponent}}...",
     "selectUser": "{{player}} o a bapala - Kgetha seripana sa {{opponent}}...",
-    "selectUserYou": "Wena o a bapala - Kgetha seripana sa {{opponent}}..."
+    "selectUserYou": "Wena o a bapala - Kgetha seripana sa {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Seripana papading",
@@ -72,7 +73,11 @@
     "solid": "se tiilego",
     "hollow": "se sekoti",
     "green": "Tala",
-    "white": "Tšhweu"
+    "white": "Tšhweu",
+    "blue": "tala ya leratadima",
+    "yellow": "serolane",
+    "dark": "leso",
+    "light": "seetša"
   },
   "board": {
     "binary": "Boto ya binary",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Bulela kotsi ya kgetho"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Raloka Quarto, papadi ya leano ya 3D yeo e šomišago AI. Raloka le motho yo mongwe goba AI, goba bogela AI e raloka le AI, ka maemo a mararo a bothata.",
+    "ogDescription": "Raloka Quarto, papadi ya leano ya 3D yeo e šomišago AI. Raloka le motho yo mongwe goba AI, goba bogela AI e raloka le AI, ka maemo a mararo a bothata."
   },
   "language": {
     "label": "Polelo",
@@ -120,6 +125,8 @@
     "playTheme": "Bapala ka {{theme}}",
     "loadError": "Sehlogo ga se gona.",
     "loading": "Go laetšwa dihlogo...",
-    "empty": "Ga go na dihlogo tše di lego gona."
+    "empty": "Ga go na dihlogo tše di lego gona.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

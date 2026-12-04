@@ -3,7 +3,7 @@ import { flushSync } from "react-dom";
 import { createRoot, type Root } from "react-dom/client";
 import App from "./App";
 import { initI18n, translate } from "./i18n/i18n";
-import { initLangPicker } from "./i18n/lang-picker";
+import { initLangPicker } from "./i18n/langPicker";
 import { Cleanup, type Dispose } from "./shared/Cleanup";
 import { fitText, requiredEl } from "./shared/dom";
 import { DEFAULT_THEME, GAME_THEMES, type ThemeId } from "./themes";

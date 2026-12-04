@@ -57,7 +57,8 @@
     "gameWon": "{{player}} mandresy - nasongadina ny tsipika fandresena",
     "selectingAI": "{{player}} milalao - misafidy sombin-javatra ho an'i {{opponent}}...",
     "selectUser": "{{player}} milalao - Misafidiana sombin-javatra ho an'i {{opponent}}...",
-    "selectUserYou": "Ianao milalao - Misafidiana sombin-javatra ho an'i {{opponent}}..."
+    "selectUserYou": "Ianao milalao - Misafidiana sombin-javatra ho an'i {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Sombin-javatra ao anaty lalao",
@@ -72,7 +73,11 @@
     "solid": "feno",
     "hollow": "lavaka",
     "green": "Maitso",
-    "white": "Fotsy"
+    "white": "Fotsy",
+    "blue": "manga",
+    "yellow": "mavo",
+    "dark": "maizina",
+    "light": "mazava"
   },
   "board": {
     "binary": "Tabilao binary",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Alefaso ny risika fisafidianana"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Milalaova Quarto, lalao stratejika 3D amin'ny solaitrabe misy faharanitan-tsaina artifisialy. Milalaova amin'olona hafa na AI, na jereo ny AI mifaninana amin'ny AI, amin'ny ambaratonga fahasarotana telo.",
+    "ogDescription": "Milalaova Quarto, lalao stratejika 3D amin'ny solaitrabe misy faharanitan-tsaina artifisialy. Milalaova amin'olona hafa na AI, na jereo ny AI mifaninana amin'ny AI, amin'ny ambaratonga fahasarotana telo."
   },
   "language": {
     "label": "Fiteny",
@@ -120,6 +125,8 @@
     "playTheme": "Milalaova amin'ny {{theme}}",
     "loadError": "Tsy misy ilay lohahevitra.",
     "loading": "Mampiditra lohahevitra...",
-    "empty": "Tsy misy lohahevitra azo ampiasaina."
+    "empty": "Tsy misy lohahevitra azo ampiasaina.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

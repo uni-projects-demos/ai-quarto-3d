@@ -57,7 +57,8 @@
     "gameWon": "{{player}} ຊະນະ - ແຖວຊະນະຖືກເນັ້ນ",
     "selectingAI": "{{player}} ກຳລັງຫຼິ້ນ - ກຳລັງເລືອກຊິ້ນໃຫ້ {{opponent}}...",
     "selectUser": "{{player}} ກຳລັງຫຼິ້ນ - ເລືອກຊິ້ນໃຫ້ {{opponent}}...",
-    "selectUserYou": "ທ່ານກຳລັງຫຼິ້ນ - ເລືອກຊິ້ນໃຫ້ {{opponent}}..."
+    "selectUserYou": "ທ່ານກຳລັງຫຼິ້ນ - ເລືອກຊິ້ນໃຫ້ {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "ຊິ້ນທີ່ກຳລັງຫຼິ້ນ",
@@ -72,7 +73,11 @@
     "solid": "ຕັນ",
     "hollow": "ກວງ",
     "green": "ສີຂຽວ",
-    "white": "ສີຂາວ"
+    "white": "ສີຂາວ",
+    "blue": "ສີຟ້າ",
+    "yellow": "ສີເຫຼືອງ",
+    "dark": "ມືດ",
+    "light": "ສະຫວ່າງ"
   },
   "board": {
     "binary": "ກະດານໄບນາຣີ",
@@ -100,8 +105,8 @@
     "turnRiskOn": "ເປີດຄວາມສ່ຽງການເລືອກ"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "ຫຼິ້ນ Quarto ເກມກະດານຍຸດທະສາດ 3D ທີ່ໃຊ້ປັນຍາປະດິດ. ຫຼິ້ນກັບຄົນອື່ນ ຫຼື AI, ຫຼືເບິ່ງ AI ແຂ່ງກັບ AI ດ້ວຍຄວາມຍາກສາມລະດັບ.",
+    "ogDescription": "ຫຼິ້ນ Quarto ເກມກະດານຍຸດທະສາດ 3D ທີ່ໃຊ້ປັນຍາປະດິດ. ຫຼິ້ນກັບຄົນອື່ນ ຫຼື AI, ຫຼືເບິ່ງ AI ແຂ່ງກັບ AI ດ້ວຍຄວາມຍາກສາມລະດັບ."
   },
   "language": {
     "label": "ພາສາ",
@@ -120,6 +125,8 @@
     "playTheme": "ຫຼິ້ນດ້ວຍ {{theme}}",
     "loadError": "ຮູບແບບບໍ່ພ້ອມໃຊ້ງານ.",
     "loading": "ກຳລັງໂຫຼດຫົວຂໍ້...",
-    "empty": "ບໍ່ມີຮູບແບບພ້ອມໃຊ້ງານ."
+    "empty": "ບໍ່ມີຮູບແບບພ້ອມໃຊ້ງານ.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

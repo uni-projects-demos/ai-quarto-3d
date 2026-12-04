@@ -57,7 +57,8 @@
     "gameWon": "Panalo si {{player}} - naka-highlight ang panalong linya",
     "selectingAI": "Naglalaro si {{player}} - pumipili ng piyesa para kay {{opponent}}...",
     "selectUser": "Naglalaro si {{player}} - Pumili ng piyesa para kay {{opponent}}...",
-    "selectUserYou": "Naglalaro ka - Pumili ng piyesa para kay {{opponent}}..."
+    "selectUserYou": "Naglalaro ka - Pumili ng piyesa para kay {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Piyesang nasa laro",
@@ -72,7 +73,11 @@
     "solid": "solid",
     "hollow": "hungkag",
     "green": "Berde",
-    "white": "Puti"
+    "white": "Puti",
+    "blue": "asul",
+    "yellow": "dilaw",
+    "dark": "madilim",
+    "light": "maliwanag"
   },
   "board": {
     "binary": "Binary board",
@@ -100,8 +105,8 @@
     "turnRiskOn": "I-on ang panganib ng pagpili"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Maglaro ng Quarto, isang 3D na estratehiyang board game na may artipisyal na intelihensiya. Maglaro laban sa ibang tao o AI, o panoorin ang AI laban sa AI, na may tatlong antas ng kahirapan.",
+    "ogDescription": "Maglaro ng Quarto, isang 3D na estratehiyang board game na may artipisyal na intelihensiya. Maglaro laban sa ibang tao o AI, o panoorin ang AI laban sa AI, na may tatlong antas ng kahirapan."
   },
   "language": {
     "label": "Wika",
@@ -120,6 +125,8 @@
     "playTheme": "Maglaro gamit ang {{theme}}",
     "loadError": "Hindi available ang tema.",
     "loading": "Nilo-load ang mga tema...",
-    "empty": "Walang available na tema."
+    "empty": "Walang available na tema.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

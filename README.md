@@ -3,8 +3,7 @@
 AI-Quarto in 3D using negamax with alpha-beta pruning, React UI and Three.js scene. Not affiliated with Gigamic.
 
 A demo of past Uppsala University Agile SWE project: [uu-game](https://github.com/Uni-Git-Projects). The Python game engine component and CLI are  
-ported and enhanced to a 3D-interactive web UI; applying skills also from other studies completed with distinction,  
-including full-stack web dev, software eng, HCI, comp graphics, AI/ML, eng math, stats and physics, and data eng...
+ported and enhanced to a 3D-interactive web UI; applying skills also from other studies completed with distinction.
 
 From recollection, it was the only, if not best game engine - and all components completed, at least with all members.  
 However, it wasn't the only time I overcome epic injuries to excel under eternal 24/7 harassment, wrongdoing plagues.
@@ -29,26 +28,26 @@ UU-Game PO:
 
 [Davide Vega D'Aurelio](https://www.researchgate.net/profile/Davide-Vega-Daurelio)
 
-## Install
+# Install
 
 ```Bash
 npm ci
 ```
 
-## Run
+# Run
 
 ```Bash
 npm run dev
 ```
 
-## Build
+# Build
 
 ```Bash
 npm run build
 npm run preview
 ```
 
-## Test
+# Test
 
 ```Bash
 npm test
@@ -108,7 +107,7 @@ stdout | tests/ai-diff.test.ts > 100-match AI vs AI > medium vs easy: 100 medium
       Tests  4 passed (4)
 ```
 
-## Contribute
+# Contribute
 
 Before making an Issue-linked Pull Request, verify it passes CI checks:
 

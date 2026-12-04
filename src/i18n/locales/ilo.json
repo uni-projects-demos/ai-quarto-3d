@@ -57,7 +57,8 @@
     "gameWon": "Nangabak ni {{player}} - naipakita ti linia a mangabak",
     "selectingAI": "Agay-ayam ni {{player}} - mangpili ti piesa para ken {{opponent}}...",
     "selectUser": "Agay-ayam ni {{player}} - Mangpili ti piesa para ken {{opponent}}...",
-    "selectUserYou": "Agay-ayamka - Mangpili ti piesa para ken {{opponent}}..."
+    "selectUserYou": "Agay-ayamka - Mangpili ti piesa para ken {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Piesa nga adda iti ay-ayam",
@@ -72,7 +73,11 @@
     "solid": "natibker",
     "hollow": "addaan abut",
     "green": "Berde",
-    "white": "Puraw"
+    "white": "Puraw",
+    "blue": "asul",
+    "yellow": "amarilyo",
+    "dark": "sipnget",
+    "light": "nalawag"
   },
   "board": {
     "binary": "Binary a tablero",
@@ -100,8 +105,8 @@
     "turnRiskOn": "I-on ti peggad ti panagpili"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Ay-ayamem ti Quarto, maysa a 3D nga ay-ayam iti tabla a kasapulan ti estratehia ken artipisial nga intelihensia. Makilaban iti sabali a tao wenno AI, wenno buyaen ti AI kontra AI, nga addaan iti tallo a tukad ti rigat.",
+    "ogDescription": "Ay-ayamem ti Quarto, maysa a 3D nga ay-ayam iti tabla a kasapulan ti estratehia ken artipisial nga intelihensia. Makilaban iti sabali a tao wenno AI, wenno buyaen ti AI kontra AI, nga addaan iti tallo a tukad ti rigat."
   },
   "language": {
     "label": "Pagsasao",
@@ -120,6 +125,8 @@
     "playTheme": "Agay-ayam nga agusar ti {{theme}}",
     "loadError": "Awan ti tema.",
     "loading": "Agkarkarga kadagiti tema...",
-    "empty": "Awan dagiti tema."
+    "empty": "Awan dagiti tema.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

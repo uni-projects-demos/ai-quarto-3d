@@ -57,7 +57,8 @@
     "gameWon": "{{player}} wint - winnende line markearre",
     "selectingAI": "{{player}} spilet - selektearret in stik foar {{opponent}}...",
     "selectUser": "{{player}} spilet - Selektearje in stik foar {{opponent}}...",
-    "selectUserYou": "Do spilest - Selektearje in stik foar {{opponent}}..."
+    "selectUserYou": "Do spilest - Selektearje in stik foar {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Stik yn it spul",
@@ -72,7 +73,11 @@
     "solid": "fol",
     "hollow": "hol",
     "green": "Grien",
-    "white": "Wyt"
+    "white": "Wyt",
+    "blue": "blau",
+    "yellow": "giel",
+    "dark": "tsjuster",
+    "light": "ljocht"
   },
   "board": {
     "binary": "Binêr boerd",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Seleksjerisiko ynskeakelje"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Spylje Quarto, in 3D-strategyboerdspul mei keunstmjittige yntelliginsje. Spylje tsjin in oare persoan of de AI, of besjoch AI tsjin AI, mei trije swierrichheidsnivo's.",
+    "ogDescription": "Spylje Quarto, in 3D-strategyboerdspul mei keunstmjittige yntelliginsje. Spylje tsjin in oare persoan of de AI, of besjoch AI tsjin AI, mei trije swierrichheidsnivo's."
   },
   "language": {
     "label": "Taal",
@@ -120,6 +125,8 @@
     "playTheme": "Spylje mei {{theme}}",
     "loadError": "Tema net beskikber.",
     "loading": "Tema’s lade...",
-    "empty": "Gjin tema's beskikber."
+    "empty": "Gjin tema's beskikber.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

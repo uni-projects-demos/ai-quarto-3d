@@ -57,7 +57,8 @@
     "gameWon": "{{player}} አሸነፈ - የማሸነፊያ መስመሩ ተደምቋል",
     "selectingAI": "{{player}} እየተጫወተ ነው - ለ{{opponent}} ቁራጭ እየመረጠ...",
     "selectUser": "{{player}} እየተጫወተ ነው - ለ{{opponent}} ቁራጭ ይምረጡ...",
-    "selectUserYou": "እርስዎ እየተጫወቱ ነው - ለ{{opponent}} ቁራጭ ይምረጡ..."
+    "selectUserYou": "እርስዎ እየተጫወቱ ነው - ለ{{opponent}} ቁራጭ ይምረጡ...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "በጨዋታ ላይ ያለ ቁራጭ",
@@ -72,7 +73,11 @@
     "solid": "ጠጣር",
     "hollow": "ባዶ",
     "green": "አረንጓዴ",
-    "white": "ነጭ"
+    "white": "ነጭ",
+    "blue": "ሰማያዊ",
+    "yellow": "ቢጫ",
+    "dark": "ጥቁር ያለ",
+    "light": "ፈዛዛ"
   },
   "board": {
     "binary": "ሁለትዮሽ ሰሌዳ",
@@ -120,6 +125,8 @@
     "playTheme": "በ{{theme}} ይጫወቱ",
     "loadError": "ገጽታ አይገኝም።",
     "loading": "ገጽታዎች በመጫን ላይ...",
-    "empty": "የሚገኙ ገጽታዎች የሉም።"
+    "empty": "የሚገኙ ገጽታዎች የሉም።",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

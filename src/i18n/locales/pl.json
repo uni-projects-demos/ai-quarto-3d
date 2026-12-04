@@ -57,7 +57,8 @@
     "gameWon": "{{player}} wygrywa — zwycięska linia podświetlona",
     "selectingAI": "{{player}} gra — wybiera pionek dla {{opponent}}...",
     "selectUser": "{{player}} gra — Wybierz pionek dla {{opponent}}...",
-    "selectUserYou": "Grasz — Wybierz pionek dla {{opponent}}..."
+    "selectUserYou": "Grasz — Wybierz pionek dla {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Pionek w grze",
@@ -72,7 +73,11 @@
     "solid": "pełny",
     "hollow": "pusty",
     "green": "Zielony",
-    "white": "Biały"
+    "white": "Biały",
+    "blue": "niebieski",
+    "yellow": "żółty",
+    "dark": "ciemny",
+    "light": "jasny"
   },
   "board": {
     "binary": "Plansza binarna",
@@ -120,6 +125,8 @@
     "playTheme": "Graj z motywem {{theme}}",
     "loadError": "Motyw niedostępny.",
     "loading": "Ładowanie motywów...",
-    "empty": "Brak dostępnych motywów."
+    "empty": "Brak dostępnych motywów.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

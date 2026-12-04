@@ -57,7 +57,8 @@
     "gameWon": "{{player}} ජය ගනී - ජයග්‍රාහී රේඛාව උද්දීපනය කර ඇත",
     "selectingAI": "{{player}} ක්‍රීඩා කරයි - {{opponent}} සඳහා කැබැල්ලක් තෝරයි...",
     "selectUser": "{{player}} ක්‍රීඩා කරයි - {{opponent}} සඳහා කැබැල්ලක් තෝරන්න...",
-    "selectUserYou": "ඔබ ක්‍රීඩා කරයි - {{opponent}} සඳහා කැබැල්ලක් තෝරන්න..."
+    "selectUserYou": "ඔබ ක්‍රීඩා කරයි - {{opponent}} සඳහා කැබැල්ලක් තෝරන්න...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "ක්‍රීඩාවේ ඇති කැබැල්ල",
@@ -72,7 +73,11 @@
     "solid": "ඝන",
     "hollow": "හිස්",
     "green": "කොළ",
-    "white": "සුදු"
+    "white": "සුදු",
+    "blue": "නිල්",
+    "yellow": "කහ",
+    "dark": "අඳුරු",
+    "light": "ලා"
   },
   "board": {
     "binary": "ද්විමය පුවරුව",
@@ -100,8 +105,8 @@
     "turnRiskOn": "තේරීමේ අවදානම සක්‍රීය කරන්න"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "කෘත්‍රිම බුද්ධිය සහිත ත්‍රිමාණ උපායමාර්ගික පුවරු ක්‍රීඩාවක් වන Quarto ක්‍රීඩා කරන්න. වෙනත් අයෙකුට හෝ AI එකට එරෙහිව ක්‍රීඩා කරන්න, නැතහොත් AI අතර තරග නරඹන්න. දුෂ්කරතා මට්ටම් තුනකි.",
+    "ogDescription": "කෘත්‍රිම බුද්ධිය සහිත ත්‍රිමාණ උපායමාර්ගික පුවරු ක්‍රීඩාවක් වන Quarto ක්‍රීඩා කරන්න. වෙනත් අයෙකුට හෝ AI එකට එරෙහිව ක්‍රීඩා කරන්න, නැතහොත් AI අතර තරග නරඹන්න. දුෂ්කරතා මට්ටම් තුනකි."
   },
   "language": {
     "label": "භාෂාව",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} තේමාවෙන් ක්‍රීඩා කරන්න",
     "loadError": "තේමාව නොමැත.",
     "loading": "තේමා පූරණය වෙමින් පවතී...",
-    "empty": "තේමා කිසිවක් නොමැත."
+    "empty": "තේමා කිසිවක් නොමැත.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

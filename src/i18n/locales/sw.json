@@ -57,7 +57,8 @@
     "gameWon": "{{player}} ameshinda - mstari wa ushindi umeangaziwa",
     "selectingAI": "{{player}} anacheza - anachagua kipande kwa {{opponent}}...",
     "selectUser": "{{player}} anacheza - Chagua kipande kwa {{opponent}}...",
-    "selectUserYou": "Unacheza - Chagua kipande kwa {{opponent}}..."
+    "selectUserYou": "Unacheza - Chagua kipande kwa {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Kipande kinachochezwa",
@@ -72,7 +73,11 @@
     "solid": "imara",
     "hollow": "chenye tundu",
     "green": "Kijani",
-    "white": "Nyeupe"
+    "white": "Nyeupe",
+    "blue": "buluu",
+    "yellow": "njano",
+    "dark": "giza",
+    "light": "angavu"
   },
   "board": {
     "binary": "Ubao wa jozi",
@@ -120,6 +125,8 @@
     "playTheme": "Cheza kwa mandhari {{theme}}",
     "loadError": "Mandhari hayapatikani.",
     "loading": "Inapakia mandhari...",
-    "empty": "Hakuna mandhari yanayopatikana."
+    "empty": "Hakuna mandhari yanayopatikana.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

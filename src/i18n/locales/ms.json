@@ -57,7 +57,8 @@
     "gameWon": "{{player}} menang - garisan kemenangan diserlahkan",
     "selectingAI": "{{player}} sedang bermain - memilih buah untuk {{opponent}}...",
     "selectUser": "{{player}} sedang bermain - Pilih buah untuk {{opponent}}...",
-    "selectUserYou": "Anda sedang bermain - Pilih buah untuk {{opponent}}..."
+    "selectUserYou": "Anda sedang bermain - Pilih buah untuk {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Buah dalam permainan",
@@ -72,7 +73,11 @@
     "solid": "pejal",
     "hollow": "berongga",
     "green": "Hijau",
-    "white": "Putih"
+    "white": "Putih",
+    "blue": "biru",
+    "yellow": "kuning",
+    "dark": "gelap",
+    "light": "cerah"
   },
   "board": {
     "binary": "Papan binari",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Hidupkan risiko pemilihan"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Main Quarto, permainan papan strategi 3D dengan kecerdasan buatan. Bermain menentang pemain lain atau AI, atau tonton AI menentang AI, dengan tiga tahap kesukaran.",
+    "ogDescription": "Main Quarto, permainan papan strategi 3D dengan kecerdasan buatan. Bermain menentang pemain lain atau AI, atau tonton AI menentang AI, dengan tiga tahap kesukaran."
   },
   "language": {
     "label": "Bahasa",
@@ -120,6 +125,8 @@
     "playTheme": "Main dengan {{theme}}",
     "loadError": "Tema tidak tersedia.",
     "loading": "Memuatkan tema...",
-    "empty": "Tiada tema tersedia."
+    "empty": "Tiada tema tersedia.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

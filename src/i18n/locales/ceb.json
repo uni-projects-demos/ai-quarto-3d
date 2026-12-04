@@ -57,7 +57,8 @@
     "gameWon": "{{player}} midaog - gi-highlight ang linya nga modaog",
     "selectingAI": "{{player}} nagdula - nagpili og piyesa para kang {{opponent}}...",
     "selectUser": "{{player}} nagdula - Pagpili og piyesa para kang {{opponent}}...",
-    "selectUserYou": "Nagdula ka - Pagpili og piyesa para kang {{opponent}}..."
+    "selectUserYou": "Nagdula ka - Pagpili og piyesa para kang {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Piyesa nga gidula",
@@ -72,7 +73,11 @@
     "solid": "solid",
     "hollow": "lungag",
     "green": "Berde",
-    "white": "Puti"
+    "white": "Puti",
+    "blue": "asul",
+    "yellow": "dalag",
+    "dark": "ngitngit",
+    "light": "hayag"
   },
   "board": {
     "binary": "Binary nga board",
@@ -100,8 +105,8 @@
     "turnRiskOn": "I-on ang risgo sa pagpili"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Dulaa ang Quarto, usa ka 3D nga board game sa estratehiya nga adunay artipisyal nga intelihensiya. Pagdula batok sa laing tawo o sa AI, o tan-awa ang AI batok sa AI, nga adunay tulo ka lebel sa kalisod.",
+    "ogDescription": "Dulaa ang Quarto, usa ka 3D nga board game sa estratehiya nga adunay artipisyal nga intelihensiya. Pagdula batok sa laing tawo o sa AI, o tan-awa ang AI batok sa AI, nga adunay tulo ka lebel sa kalisod."
   },
   "language": {
     "label": "Pinulongan",
@@ -120,6 +125,8 @@
     "playTheme": "Pagdula gamit ang {{theme}}",
     "loadError": "Dili magamit ang tema.",
     "loading": "Nag-load sa mga tema...",
-    "empty": "Walay magamit nga mga tema."
+    "empty": "Walay magamit nga mga tema.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

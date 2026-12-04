@@ -57,7 +57,8 @@
     "gameWon": "{{player}} menang - garis menang disorot",
     "selectingAI": "{{player}} lagi dolanan - milih bidak kanggo {{opponent}}...",
     "selectUser": "{{player}} lagi dolanan - Pilih bidak kanggo {{opponent}}...",
-    "selectUserYou": "Sampeyan lagi dolanan - Pilih bidak kanggo {{opponent}}..."
+    "selectUserYou": "Sampeyan lagi dolanan - Pilih bidak kanggo {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Bidak sing lagi dimainake",
@@ -72,7 +73,11 @@
     "solid": "padhet",
     "hollow": "bolong",
     "green": "Ijo",
-    "white": "Putih"
+    "white": "Putih",
+    "blue": "biru",
+    "yellow": "kuning",
+    "dark": "peteng",
+    "light": "padhang"
   },
   "board": {
     "binary": "Papan biner",
@@ -120,6 +125,8 @@
     "playTheme": "Dolanan nganggo {{theme}}",
     "loadError": "Tema ora kasedhiya.",
     "loading": "Ngemot tema...",
-    "empty": "Ora ana tema sing kasedhiya."
+    "empty": "Ora ana tema sing kasedhiya.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

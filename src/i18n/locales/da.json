@@ -57,7 +57,8 @@
     "gameWon": "{{player}} vinder - vindende linje fremhævet",
     "selectingAI": "{{player}} spiller - vælger en brik til {{opponent}}...",
     "selectUser": "{{player}} spiller - Vælg en brik til {{opponent}}...",
-    "selectUserYou": "Du spiller - Vælg en brik til {{opponent}}..."
+    "selectUserYou": "Du spiller - Vælg en brik til {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Brik i spil",
@@ -72,7 +73,11 @@
     "solid": "massiv",
     "hollow": "hul",
     "green": "Grøn",
-    "white": "Hvid"
+    "white": "Hvid",
+    "blue": "blå",
+    "yellow": "gul",
+    "dark": "mørk",
+    "light": "lys"
   },
   "board": {
     "binary": "Binært bræt",
@@ -120,6 +125,8 @@
     "playTheme": "Spil med {{theme}}",
     "loadError": "Temaet er ikke tilgængeligt.",
     "loading": "Indlæser temaer...",
-    "empty": "Ingen temaer er tilgængelige."
+    "empty": "Ingen temaer er tilgængelige.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

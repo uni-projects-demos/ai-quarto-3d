@@ -57,7 +57,8 @@
     "gameWon": "{{player}} gaña - liña gañadora resaltada",
     "selectingAI": "{{player}} está xogando - seleccionando unha peza para {{opponent}}...",
     "selectUser": "{{player}} está xogando - Selecciona unha peza para {{opponent}}...",
-    "selectUserYou": "Estás xogando - Selecciona unha peza para {{opponent}}..."
+    "selectUserYou": "Estás xogando - Selecciona unha peza para {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Peza en xogo",
@@ -72,7 +73,11 @@
     "solid": "maciza",
     "hollow": "oca",
     "green": "Verde",
-    "white": "Branco"
+    "white": "Branco",
+    "blue": "azul",
+    "yellow": "amarelo",
+    "dark": "escuro",
+    "light": "claro"
   },
   "board": {
     "binary": "Taboleiro binario",
@@ -120,6 +125,8 @@
     "playTheme": "Xogar con {{theme}}",
     "loadError": "O tema non está dispoñible.",
     "loading": "Cargando temas...",
-    "empty": "Non hai temas dispoñibles."
+    "empty": "Non hai temas dispoñibles.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

@@ -57,7 +57,8 @@
     "gameWon": "{{player}} vinner - vinnende linje uthevet",
     "selectingAI": "{{player}} spiller - velger en brikke til {{opponent}}...",
     "selectUser": "{{player}} spiller - Velg en brikke til {{opponent}}...",
-    "selectUserYou": "Du spiller - Velg en brikke til {{opponent}}..."
+    "selectUserYou": "Du spiller - Velg en brikke til {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Brikke i spill",
@@ -72,7 +73,11 @@
     "solid": "massiv",
     "hollow": "hul",
     "green": "Grønn",
-    "white": "Hvit"
+    "white": "Hvit",
+    "blue": "blå",
+    "yellow": "gul",
+    "dark": "mørk",
+    "light": "lys"
   },
   "board": {
     "binary": "Binært brett",
@@ -120,6 +125,8 @@
     "playTheme": "Spill med {{theme}}",
     "loadError": "Temaet er ikke tilgjengelig.",
     "loading": "Laster inn temaer...",
-    "empty": "Ingen temaer er tilgjengelige."
+    "empty": "Ingen temaer er tilgjengelige.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

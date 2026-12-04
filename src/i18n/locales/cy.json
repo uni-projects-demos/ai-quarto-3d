@@ -57,7 +57,8 @@
     "gameWon": "{{player}} sy’n ennill - llinell fuddugol wedi’i hamlygu",
     "selectingAI": "Mae {{player}} yn chwarae - yn dewis darn i {{opponent}}...",
     "selectUser": "Mae {{player}} yn chwarae - Dewiswch ddarn i {{opponent}}...",
-    "selectUserYou": "Rydych chi’n chwarae - Dewiswch ddarn i {{opponent}}..."
+    "selectUserYou": "Rydych chi’n chwarae - Dewiswch ddarn i {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Darn mewn chwarae",
@@ -72,7 +73,11 @@
     "solid": "solet",
     "hollow": "gwag",
     "green": "Gwyrdd",
-    "white": "Gwyn"
+    "white": "Gwyn",
+    "blue": "glas",
+    "yellow": "melyn",
+    "dark": "tywyll",
+    "light": "golau"
   },
   "board": {
     "binary": "Bwrdd deuaidd",
@@ -120,6 +125,8 @@
     "playTheme": "Chwarae gyda {{theme}}",
     "loadError": "Nid yw'r thema ar gael.",
     "loading": "Wrthi’n llwytho themâu...",
-    "empty": "Nid oes themâu ar gael."
+    "empty": "Nid oes themâu ar gael.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

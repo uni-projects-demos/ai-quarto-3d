@@ -57,7 +57,8 @@
     "gameWon": "{{player}} يفوز - تم تمييز الخط الفائز",
     "selectingAI": "{{player}} يلعب - يختار قطعة لـ {{opponent}}...",
     "selectUser": "{{player}} يلعب - اختر قطعة لـ {{opponent}}...",
-    "selectUserYou": "أنت تلعب - اختر قطعة لـ {{opponent}}..."
+    "selectUserYou": "أنت تلعب - اختر قطعة لـ {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "القطعة قيد اللعب",
@@ -72,7 +73,11 @@
     "solid": "مصمت",
     "hollow": "مجوف",
     "green": "أخضر",
-    "white": "أبيض"
+    "white": "أبيض",
+    "blue": "أزرق",
+    "yellow": "أصفر",
+    "dark": "داكن",
+    "light": "فاتح"
   },
   "board": {
     "binary": "اللوحة الثنائية",
@@ -120,6 +125,8 @@
     "playTheme": "العب بسمة {{theme}}",
     "loadError": "السمة غير متاحة.",
     "loading": "جارٍ تحميل السمات...",
-    "empty": "لا توجد سمات متاحة."
+    "empty": "لا توجد سمات متاحة.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

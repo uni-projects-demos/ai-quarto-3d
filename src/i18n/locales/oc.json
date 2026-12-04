@@ -57,7 +57,8 @@
     "gameWon": "{{player}} ganha - linha ganhaire mesa en evidéncia",
     "selectingAI": "{{player}} jòga - selecciona una pèça per {{opponent}}...",
     "selectUser": "{{player}} jòga - Selecciona una pèça per {{opponent}}...",
-    "selectUserYou": "Tu jògas - Selecciona una pèça per {{opponent}}..."
+    "selectUserYou": "Tu jògas - Selecciona una pèça per {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Pèça en jòc",
@@ -72,7 +73,11 @@
     "solid": "plen",
     "hollow": "cavat",
     "green": "Verd",
-    "white": "Blanc"
+    "white": "Blanc",
+    "blue": "blau",
+    "yellow": "jaune",
+    "dark": "escur",
+    "light": "clar"
   },
   "board": {
     "binary": "Taulièr binari",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Activar lo risc de seleccion"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Jogatz a Quarto, un jòc de taula estrategic 3D amb intelligéncia artificiala. Jogatz contra una autra persona o l'IA, o agachatz l'IA contra l'IA, amb tres nivèls de dificultat.",
+    "ogDescription": "Jogatz a Quarto, un jòc de taula estrategic 3D amb intelligéncia artificiala. Jogatz contra una autra persona o l'IA, o agachatz l'IA contra l'IA, amb tres nivèls de dificultat."
   },
   "language": {
     "label": "Lenga",
@@ -120,6 +125,8 @@
     "playTheme": "Jogar amb {{theme}}",
     "loadError": "Lo tèma es pas disponible.",
     "loading": "Cargament dels tèmas...",
-    "empty": "I a pas de tèmas disponibles."
+    "empty": "I a pas de tèmas disponibles.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

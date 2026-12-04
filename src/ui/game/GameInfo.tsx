@@ -135,11 +135,6 @@ export function GameInfo(): JSX.Element {
 
       <BinaryBoard />
       <SelectionRisk />
-
-      <footer className="ported-note">
-        <span data-i18n="app.eyebrow">A ported enhancement of</span>{" "}
-        <span>uni-git-projects/uu-game</span>
-      </footer>
     </aside>
   );
 }

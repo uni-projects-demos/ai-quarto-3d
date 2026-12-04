@@ -59,10 +59,6 @@ button {
   padding: 0;
   color: var(--gold);
 
-  &:not(:disabled):hover {
-    background: rgba(233, 185, 110, 0.14);
-  }
-
   svg {
     @extend %stroke-icon;
     width: 19px;
@@ -129,12 +125,16 @@ button {
 
   .icon-button {
     color: var(--control-lit-accent);
-
-    &:not(:disabled):hover {
-      border-color: var(--control-lit-accent);
-      background: var(--control-hover-surface);
-    }
   }
+}
+
+.icon-button:not(:disabled):hover {
+  background: rgba(233, 185, 110, 0.14);
+}
+
+.game-controls .icon-button:not(:disabled):hover {
+  border-color: var(--control-lit-accent);
+  background: var(--control-hover-surface);
 }
 
 .control-grid {

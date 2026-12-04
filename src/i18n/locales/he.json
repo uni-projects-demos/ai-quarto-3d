@@ -57,7 +57,8 @@
     "gameWon": "{{player}} ניצח/ה - שורת הניצחון מודגשת",
     "selectingAI": "התור של {{player}} - בחירת כלי עבור {{opponent}}...",
     "selectUser": "התור של {{player}} - יש לבחור כלי עבור {{opponent}}...",
-    "selectUserYou": "התור שלך - יש לבחור כלי עבור {{opponent}}..."
+    "selectUserYou": "התור שלך - יש לבחור כלי עבור {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "הכלי שבמשחק",
@@ -72,7 +73,11 @@
     "solid": "מלא",
     "hollow": "חלול",
     "green": "ירוק",
-    "white": "לבן"
+    "white": "לבן",
+    "blue": "כחול",
+    "yellow": "צהוב",
+    "dark": "כהה",
+    "light": "בהיר"
   },
   "board": {
     "binary": "לוח בינארי",
@@ -120,6 +125,8 @@
     "playTheme": "שחק עם {{theme}}",
     "loadError": "ערכת הנושא אינה זמינה.",
     "loading": "טוען ערכות נושא...",
-    "empty": "אין ערכות נושא זמינות."
+    "empty": "אין ערכות נושא זמינות.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

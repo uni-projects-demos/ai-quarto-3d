@@ -57,7 +57,8 @@
     "gameWon": "{{player}} ਜਿੱਤ ਗਿਆ - ਜਿੱਤ ਵਾਲੀ ਲਾਈਨ ਹਾਈਲਾਈਟ ਕੀਤੀ",
     "selectingAI": "{{player}} ਖੇਡ ਰਿਹਾ ਹੈ - {{opponent}} ਲਈ ਮੋਹਰਾ ਚੁਣ ਰਿਹਾ ਹੈ...",
     "selectUser": "{{player}} ਖੇਡ ਰਿਹਾ ਹੈ - {{opponent}} ਲਈ ਮੋਹਰਾ ਚੁਣੋ...",
-    "selectUserYou": "ਤੁਸੀਂ ਖੇਡ ਰਹੇ ਹੋ - {{opponent}} ਲਈ ਮੋਹਰਾ ਚੁਣੋ..."
+    "selectUserYou": "ਤੁਸੀਂ ਖੇਡ ਰਹੇ ਹੋ - {{opponent}} ਲਈ ਮੋਹਰਾ ਚੁਣੋ...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "ਖੇਡ ਵਿੱਚ ਮੋਹਰਾ",
@@ -72,7 +73,11 @@
     "solid": "ਠੋਸ",
     "hollow": "ਖੋਖਲਾ",
     "green": "ਹਰਾ",
-    "white": "ਚਿੱਟਾ"
+    "white": "ਚਿੱਟਾ",
+    "blue": "ਨੀਲਾ",
+    "yellow": "ਪੀਲਾ",
+    "dark": "ਗੂੜ੍ਹਾ",
+    "light": "ਹਲਕਾ"
   },
   "board": {
     "binary": "ਬਾਈਨਰੀ ਬੋਰਡ",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} ਥੀਮ ਵਿੱਚ ਖੇਡੋ",
     "loadError": "ਥੀਮ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।",
     "loading": "ਥੀਮ ਲੋਡ ਹੋ ਰਹੇ ਹਨ...",
-    "empty": "ਕੋਈ ਥੀਮ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।"
+    "empty": "ਕੋਈ ਥੀਮ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

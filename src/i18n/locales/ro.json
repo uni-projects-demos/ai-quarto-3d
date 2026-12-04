@@ -57,7 +57,8 @@
     "gameWon": "{{player}} câștigă - linia câștigătoare este evidențiată",
     "selectingAI": "{{player}} joacă - selectează o piesă pentru {{opponent}}...",
     "selectUser": "{{player}} joacă - Selectează o piesă pentru {{opponent}}...",
-    "selectUserYou": "Tu joci - Selectează o piesă pentru {{opponent}}..."
+    "selectUserYou": "Tu joci - Selectează o piesă pentru {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Piesă în joc",
@@ -72,7 +73,11 @@
     "solid": "plină",
     "hollow": "goală",
     "green": "Verde",
-    "white": "Alb"
+    "white": "Alb",
+    "blue": "albastru",
+    "yellow": "galben",
+    "dark": "închis",
+    "light": "deschis"
   },
   "board": {
     "binary": "Tablă binară",
@@ -120,6 +125,8 @@
     "playTheme": "Joacă cu tema {{theme}}",
     "loadError": "Tema nu este disponibilă.",
     "loading": "Se încarcă temele...",
-    "empty": "Nu există teme disponibile."
+    "empty": "Nu există teme disponibile.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

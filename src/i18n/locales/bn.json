@@ -57,7 +57,8 @@
     "gameWon": "{{player}} জিতেছে - বিজয়ী রেখা হাইলাইট করা হয়েছে",
     "selectingAI": "{{player}} খেলছে - {{opponent}}-এর জন্য একটি গুটি বেছে নিচ্ছে...",
     "selectUser": "{{player}} খেলছে - {{opponent}}-এর জন্য একটি গুটি বেছে নিন...",
-    "selectUserYou": "আপনি খেলছেন - {{opponent}}-এর জন্য একটি গুটি বেছে নিন..."
+    "selectUserYou": "আপনি খেলছেন - {{opponent}}-এর জন্য একটি গুটি বেছে নিন...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "খেলার গুটি",
@@ -72,7 +73,11 @@
     "solid": "সলিড",
     "hollow": "ফাঁপা",
     "green": "সবুজ",
-    "white": "সাদা"
+    "white": "সাদা",
+    "blue": "নীল",
+    "yellow": "হলুদ",
+    "dark": "গাঢ়",
+    "light": "হালকা"
   },
   "board": {
     "binary": "বাইনারি বোর্ড",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} থিমে খেলুন",
     "loadError": "থিম উপলব্ধ নেই।",
     "loading": "থিম লোড হচ্ছে...",
-    "empty": "কোনো থিম উপলব্ধ নেই।"
+    "empty": "কোনো থিম উপলব্ধ নেই।",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

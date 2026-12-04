@@ -57,7 +57,8 @@
     "gameWon": "{{player}} gewinnt – Gewinnlinie hervorgehoben",
     "selectingAI": "{{player}} spielt – wählt eine Figur für {{opponent}} aus...",
     "selectUser": "{{player}} spielt – Wähle eine Figur für {{opponent}} aus...",
-    "selectUserYou": "Du spielst – Wähle eine Figur für {{opponent}} aus..."
+    "selectUserYou": "Du spielst – Wähle eine Figur für {{opponent}} aus...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Figur im Spiel",
@@ -72,7 +73,11 @@
     "round": "rund",
     "square": "quadratisch",
     "solid": "massiv",
-    "hollow": "hohl"
+    "hollow": "hohl",
+    "blue": "blau",
+    "yellow": "gelb",
+    "dark": "dunkel",
+    "light": "hell"
   },
   "board": {
     "binary": "Binäres Brett",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} spielen",
     "loadError": "Thema nicht verfügbar.",
     "loading": "Themen werden geladen...",
-    "empty": "Keine Themen verfügbar."
+    "empty": "Keine Themen verfügbar.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

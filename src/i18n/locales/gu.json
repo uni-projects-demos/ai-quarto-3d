@@ -57,7 +57,8 @@
     "gameWon": "{{player}} જીત્યો - વિજેતા રેખા હાઇલાઇટ થઈ",
     "selectingAI": "{{player}} રમી રહ્યો છે - {{opponent}} માટે ગોટી પસંદ કરી રહ્યો છે...",
     "selectUser": "{{player}} રમી રહ્યો છે - {{opponent}} માટે ગોટી પસંદ કરો...",
-    "selectUserYou": "તમે રમી રહ્યા છો - {{opponent}} માટે ગોટી પસંદ કરો..."
+    "selectUserYou": "તમે રમી રહ્યા છો - {{opponent}} માટે ગોટી પસંદ કરો...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "રમતમાં ગોટી",
@@ -72,7 +73,11 @@
     "solid": "ઘન",
     "hollow": "પોલી",
     "green": "લીલો",
-    "white": "સફેદ"
+    "white": "સફેદ",
+    "blue": "વાદળી",
+    "yellow": "પીળો",
+    "dark": "ઘેરો",
+    "light": "આછો"
   },
   "board": {
     "binary": "બાઇનરી બોર્ડ",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} થીમમાં રમો",
     "loadError": "થીમ ઉપલબ્ધ નથી.",
     "loading": "થીમ લોડ થઈ રહી છે...",
-    "empty": "કોઈ થીમ ઉપલબ્ધ નથી."
+    "empty": "કોઈ થીમ ઉપલબ્ધ નથી.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

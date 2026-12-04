@@ -57,7 +57,8 @@
     "gameWon": "{{player}} gewënnt - Gewënnlinn ervirgehuewen",
     "selectingAI": "{{player}} spillt - wielt eng Figur fir {{opponent}}...",
     "selectUser": "{{player}} spillt - Wiel eng Figur fir {{opponent}}...",
-    "selectUserYou": "Du spills - Wiel eng Figur fir {{opponent}}..."
+    "selectUserYou": "Du spills - Wiel eng Figur fir {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Figur am Spill",
@@ -72,7 +73,11 @@
     "solid": "massiv",
     "hollow": "huel",
     "green": "Gréng",
-    "white": "Wäiss"
+    "white": "Wäiss",
+    "blue": "blo",
+    "yellow": "giel",
+    "dark": "donkel",
+    "light": "hell"
   },
   "board": {
     "binary": "Binärt Briet",
@@ -120,6 +125,8 @@
     "playTheme": "Mat {{theme}} spillen",
     "loadError": "Thema net disponibel.",
     "loading": "Theemen gi gelueden...",
-    "empty": "Keng Theeme disponibel."
+    "empty": "Keng Theeme disponibel.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

@@ -57,7 +57,8 @@
     "gameWon": "{{player}} alongi - ligne ya kolonga emonisami",
     "selectingAI": "{{player}} azali kosakana - azali kopona eteni mpo na {{opponent}}...",
     "selectUser": "{{player}} azali kosakana - Pona eteni mpo na {{opponent}}...",
-    "selectUserYou": "Yo ozali kosakana - Pona eteni mpo na {{opponent}}..."
+    "selectUserYou": "Yo ozali kosakana - Pona eteni mpo na {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Eteni na lisano",
@@ -72,7 +73,11 @@
     "solid": "makasi",
     "hollow": "mpamba",
     "green": "Mai ya pondu",
-    "white": "Mpɛmbɛ"
+    "white": "Mpɛmbɛ",
+    "blue": "ble",
+    "yellow": "jaune",
+    "dark": "molili",
+    "light": "polele"
   },
   "board": {
     "binary": "Etanda binaire",
@@ -120,6 +125,8 @@
     "playTheme": "Sakana na {{theme}}",
     "loadError": "Motó ya likambo ezali te.",
     "loading": "Kozongisa mitó ya makambo...",
-    "empty": "Mitó ya makambo ezali te."
+    "empty": "Mitó ya makambo ezali te.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

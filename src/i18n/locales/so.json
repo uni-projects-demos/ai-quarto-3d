@@ -57,7 +57,8 @@
     "gameWon": "{{player}} wuu guulaystay - safka guusha waa la iftiimiyay",
     "selectingAI": "{{player}} wuu ciyaarayaa - wuxuu u dooranayaa gabal {{opponent}}...",
     "selectUser": "{{player}} wuu ciyaarayaa - u dooro gabal {{opponent}}...",
-    "selectUserYou": "Adiga ayaa ciyaaraya - u dooro gabal {{opponent}}..."
+    "selectUserYou": "Adiga ayaa ciyaaraya - u dooro gabal {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Gabal ciyaarta ku jira",
@@ -72,7 +73,11 @@
     "solid": "adag",
     "hollow": "dalool leh",
     "green": "Cagaar",
-    "white": "Caddaan"
+    "white": "Caddaan",
+    "blue": "buluug",
+    "yellow": "jaalle",
+    "dark": "madow",
+    "light": "khafiif"
   },
   "board": {
     "binary": "Loox binary",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Shid khatarta doorashada"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Ciyaar Quarto, ciyaar loox istaraatiiji ah oo 3D ah oo leh sirdoon macmal ah. La ciyaar qof kale ama AI, ama daawo AI oo la ciyaaraya AI, saddex heer oo adkaansho leh.",
+    "ogDescription": "Ciyaar Quarto, ciyaar loox istaraatiiji ah oo 3D ah oo leh sirdoon macmal ah. La ciyaar qof kale ama AI, ama daawo AI oo la ciyaaraya AI, saddex heer oo adkaansho leh."
   },
   "language": {
     "label": "Luuqad",
@@ -120,6 +125,8 @@
     "playTheme": "Ku ciyaar {{theme}}",
     "loadError": "Muuqaal lama heli karo.",
     "loading": "Mawduucyada waa la soo rarayaa...",
-    "empty": "Muuqaallo lama heli karo."
+    "empty": "Muuqaallo lama heli karo.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

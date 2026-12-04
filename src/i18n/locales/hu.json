@@ -57,7 +57,8 @@
     "gameWon": "{{player}} nyer - a nyerő vonal kiemelve",
     "selectingAI": "{{player}} játszik - bábut választ {{opponent}} számára...",
     "selectUser": "{{player}} játszik - Válassz bábut {{opponent}} számára...",
-    "selectUserYou": "Te játszol - Válassz bábut {{opponent}} számára..."
+    "selectUserYou": "Te játszol - Válassz bábut {{opponent}} számára...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Játékban lévő bábu",
@@ -72,7 +73,11 @@
     "solid": "tömör",
     "hollow": "üreges",
     "green": "Zöld",
-    "white": "Fehér"
+    "white": "Fehér",
+    "blue": "kék",
+    "yellow": "sárga",
+    "dark": "sötét",
+    "light": "világos"
   },
   "board": {
     "binary": "Bináris tábla",
@@ -120,6 +125,8 @@
     "playTheme": "Játék a következő témával: {{theme}}",
     "loadError": "A téma nem érhető el.",
     "loading": "Témák betöltése...",
-    "empty": "Nincsenek elérhető témák."
+    "empty": "Nincsenek elérhető témák.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

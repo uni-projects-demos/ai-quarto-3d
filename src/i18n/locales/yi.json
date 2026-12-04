@@ -57,7 +57,8 @@
     "gameWon": "{{player}} געווינט - די געווינער־ליניע איז באַצייכנט",
     "selectingAI": "{{player}} שפּילט - קלײַבט אַ שטיקל פֿאַר {{opponent}}...",
     "selectUser": "{{player}} שפּילט - קלײַבט אַ שטיקל פֿאַר {{opponent}}...",
-    "selectUserYou": "איר שפּילט - קלײַבט אַ שטיקל פֿאַר {{opponent}}..."
+    "selectUserYou": "איר שפּילט - קלײַבט אַ שטיקל פֿאַר {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "שטיקל אין שפּיל",
@@ -72,7 +73,11 @@
     "solid": "פֿול",
     "hollow": "הויל",
     "green": "גרין",
-    "white": "ווייס"
+    "white": "ווייס",
+    "blue": "בלוי",
+    "yellow": "געל",
+    "dark": "טונקל",
+    "light": "העל"
   },
   "board": {
     "binary": "בינאַרער ברעט",
@@ -100,8 +105,8 @@
     "turnRiskOn": "מאַך אָן אויסקלײַב־ריזיקירן"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "שפּילט Quarto, אַ 3D סטראַטעגיע־ברעטשפּיל מיט קינסטלעכער אינטעליגענץ. שפּילט קעגן אַן אַנדער מענטש אָדער AI, אָדער קוקט AI קעגן AI, מיט דרײַ שוועריקייט־שטאַפּלען.",
+    "ogDescription": "שפּילט Quarto, אַ 3D סטראַטעגיע־ברעטשפּיל מיט קינסטלעכער אינטעליגענץ. שפּילט קעגן אַן אַנדער מענטש אָדער AI, אָדער קוקט AI קעגן AI, מיט דרײַ שוועריקייט־שטאַפּלען."
   },
   "language": {
     "label": "שפּראַך",
@@ -120,6 +125,8 @@
     "playTheme": "שפּיל מיט {{theme}}",
     "loadError": "טעמע איז נישט בנימצא.",
     "loading": "טעמעס ווערן געלאָדן...",
-    "empty": "קיין טעמעס זענען נישט בנימצא."
+    "empty": "קיין טעמעס זענען נישט בנימצא.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

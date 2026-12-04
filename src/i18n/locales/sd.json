@@ -57,7 +57,8 @@
     "gameWon": "{{player}} کٽي ويو - کٽڻ واري لائين نمايان ڪئي وئي",
     "selectingAI": "{{player}} کيڏي رهيو آهي - {{opponent}} لاءِ مهر چونڊي رهيو آهي...",
     "selectUser": "{{player}} کيڏي رهيو آهي - {{opponent}} لاءِ مهر چونڊيو...",
-    "selectUserYou": "توهان کيڏي رهيا آهيو - {{opponent}} لاءِ مهر چونڊيو..."
+    "selectUserYou": "توهان کيڏي رهيا آهيو - {{opponent}} لاءِ مهر چونڊيو...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "راند ۾ مهر",
@@ -72,7 +73,11 @@
     "solid": "ٺوس",
     "hollow": "کوکلو",
     "green": "سائو",
-    "white": "اڇو"
+    "white": "اڇو",
+    "blue": "نيرو",
+    "yellow": "پيلو",
+    "dark": "گهرو",
+    "light": "هلڪو"
   },
   "board": {
     "binary": "بائنري بورڊ",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} ٿيم سان کيڏو",
     "loadError": "ٿيم دستياب ناهي.",
     "loading": "ٿيم لوڊ ٿي رهيا آهن...",
-    "empty": "ڪو ٿيم دستياب ناهي."
+    "empty": "ڪو ٿيم دستياب ناهي.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

@@ -57,7 +57,8 @@
     "gameWon": "{{player}} wen - wenlyn is uitgelig",
     "selectingAI": "{{player}} speel - kies ’n stuk vir {{opponent}}...",
     "selectUser": "{{player}} speel - Kies ’n stuk vir {{opponent}}...",
-    "selectUserYou": "Jy speel - Kies ’n stuk vir {{opponent}}..."
+    "selectUserYou": "Jy speel - Kies ’n stuk vir {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Stuk in spel",
@@ -72,7 +73,11 @@
     "solid": "solied",
     "hollow": "hol",
     "green": "Groen",
-    "white": "Wit"
+    "white": "Wit",
+    "blue": "blou",
+    "yellow": "geel",
+    "dark": "donker",
+    "light": "lig"
   },
   "board": {
     "binary": "Binêre bord",
@@ -120,6 +125,8 @@
     "playTheme": "Speel met {{theme}}",
     "loadError": "Tema nie beskikbaar nie.",
     "loading": "Temas word gelaai...",
-    "empty": "Geen temas beskikbaar nie."
+    "empty": "Geen temas beskikbaar nie.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

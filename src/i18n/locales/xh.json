@@ -57,7 +57,8 @@
     "gameWon": "{{player}} uphumelele - umgca wokuphumelela uqaqambisiwe",
     "selectingAI": "{{player}} uyadlala - ukhethela {{opponent}} iqhekeza...",
     "selectUser": "{{player}} uyadlala - khethela {{opponent}} iqhekeza...",
-    "selectUserYou": "Uyadlala - khethela {{opponent}} iqhekeza..."
+    "selectUserYou": "Uyadlala - khethela {{opponent}} iqhekeza...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Iqhekeza elisemdlalweni",
@@ -72,7 +73,11 @@
     "solid": "qinile",
     "hollow": "linomngxuma",
     "green": "Luhlaza",
-    "white": "Mhlophe"
+    "white": "Mhlophe",
+    "blue": "luhlaza okwesibhakabhaka",
+    "yellow": "tyheli",
+    "dark": "mnyama",
+    "light": "khanyayo"
   },
   "board": {
     "binary": "Ibhodi ye-binary",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Vula umngcipheko wokukhetha"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Dlala iQuarto, umdlalo webhodi we-3D weqhinga one-AI. Dlala nomnye umntu okanye i-AI, okanye ubukele i-AI idlala ne-AI, ngamanqanaba amathathu obunzima.",
+    "ogDescription": "Dlala iQuarto, umdlalo webhodi we-3D weqhinga one-AI. Dlala nomnye umntu okanye i-AI, okanye ubukele i-AI idlala ne-AI, ngamanqanaba amathathu obunzima."
   },
   "language": {
     "label": "Ulwimi",
@@ -120,6 +125,8 @@
     "playTheme": "Dlala nge-{{theme}}",
     "loadError": "Umxholo awufumaneki.",
     "loading": "Kulayishwa imixholo...",
-    "empty": "Akukho mixholo ikhoyo."
+    "empty": "Akukho mixholo ikhoyo.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

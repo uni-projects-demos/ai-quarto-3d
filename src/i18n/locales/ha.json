@@ -57,7 +57,8 @@
     "gameWon": "{{player}} ya yi nasara - an haskaka layin nasara",
     "selectingAI": "{{player}} yana wasa - yana zaɓar guntu ga {{opponent}}...",
     "selectUser": "{{player}} yana wasa - Zaɓi guntu ga {{opponent}}...",
-    "selectUserYou": "Kana wasa - Zaɓi guntu ga {{opponent}}..."
+    "selectUserYou": "Kana wasa - Zaɓi guntu ga {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Guntu a wasa",
@@ -72,7 +73,11 @@
     "solid": "cikakke",
     "hollow": "mai rami",
     "green": "Kore",
-    "white": "Fari"
+    "white": "Fari",
+    "blue": "shuɗi",
+    "yellow": "rawaya",
+    "dark": "duhu",
+    "light": "haske"
   },
   "board": {
     "binary": "Allon binary",
@@ -120,6 +125,8 @@
     "playTheme": "Yi wasa da {{theme}}",
     "loadError": "Jigo ba ya samuwa.",
     "loading": "Ana loda jigogi...",
-    "empty": "Babu jigogin da ake da su."
+    "empty": "Babu jigogin da ake da su.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

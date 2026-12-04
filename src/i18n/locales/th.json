@@ -57,7 +57,8 @@
     "gameWon": "{{player}} ชนะ - เน้นแนวชนะแล้ว",
     "selectingAI": "{{player}} กำลังเล่น - กำลังเลือกชิ้นให้ {{opponent}}...",
     "selectUser": "{{player}} กำลังเล่น - เลือกชิ้นให้ {{opponent}}...",
-    "selectUserYou": "คุณกำลังเล่น - เลือกชิ้นให้ {{opponent}}..."
+    "selectUserYou": "คุณกำลังเล่น - เลือกชิ้นให้ {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "ชิ้นที่กำลังเล่น",
@@ -72,7 +73,11 @@
     "solid": "ทึบ",
     "hollow": "กลวง",
     "green": "สีเขียว",
-    "white": "สีขาว"
+    "white": "สีขาว",
+    "blue": "สีน้ำเงิน",
+    "yellow": "สีเหลือง",
+    "dark": "สีเข้ม",
+    "light": "สีอ่อน"
   },
   "board": {
     "binary": "กระดานไบนารี",
@@ -120,6 +125,8 @@
     "playTheme": "เล่นด้วยธีม {{theme}}",
     "loadError": "ธีมไม่พร้อมใช้งาน",
     "loading": "กำลังโหลดธีม...",
-    "empty": "ไม่มีธีมพร้อมใช้งาน"
+    "empty": "ไม่มีธีมพร้อมใช้งาน",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

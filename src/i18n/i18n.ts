@@ -4,6 +4,7 @@ import { getPresentedPieceTraits } from "../render/piecePresentation";
 import type { Dispose } from "../shared/Cleanup";
 import { readStorage, saveStorage } from "../shared/storage";
 import { DEFAULT_THEME, type ThemeId, themeColKeys } from "../themes";
+import { localeTag } from "./langNames";
 import engResource from "./locales/en.json";
 import type { TranslationKey, TranslationRecords, TranslationTree } from "./types";
 
@@ -30,6 +31,10 @@ const RTL_LANGS: ReadonlySet<string> = new Set<string>([
 const LANG_ALIASES: Readonly<Record<string, string>> = {
   in: "id",
   iw: "he",
+  nb: "no",
+  nn: "no",
+  nso: "ns",
+  fil: "tl",
 };
 const localeMods: Record<string, () => Promise<unknown>> = import.meta.glob<unknown>(
   ["./locales/*.json", "!./locales/en.json"],
@@ -138,7 +143,7 @@ function applyTransAttr(attr: "aria-label" | "title" | "content"): void {
 }
 
 function applyLang(): void {
-  document.documentElement.lang = curLocale;
+  document.documentElement.lang = localeTag(curLocale);
   document.documentElement.dir = RTL_LANGS.has(curLocale) ? "rtl" : "ltr";
 
   for (const el of document.querySelectorAll<HTMLElement>("[data-i18n]")) {

@@ -1,30 +1,13 @@
 import { Cleanup, type Dispose } from "../shared/Cleanup";
 import { requiredEl } from "../shared/dom";
 import { changeLang, curLang, LOCALES, type Locale, onLangChange } from "./i18n";
-import { fbLatinAlphLangs, fbNativeLangs } from "./lang-names";
+import { languageName, localeTag } from "./langNames";
 
 interface LangOption {
   code: Locale;
-  native: string;
-  english: string;
+  name: string;
+  lang: string;
   search: string;
-}
-
-function fbLangName(code: string, dispLocale: string): string {
-  if (dispLocale === "en") return fbLatinAlphLangs[code] ?? fbNativeLangs[code] ?? code;
-  return fbNativeLangs[code] ?? code;
-}
-
-function langName(code: string, dispLocale: string): string {
-  const fb: string = fbLangName(code, dispLocale);
-  try {
-    const displayed: string | undefined = new Intl.DisplayNames([dispLocale], {
-      type: "language",
-    }).of(code);
-    return displayed !== undefined && displayed !== code ? displayed : fb;
-  } catch {
-    return fb;
-  }
 }
 
 function normSearch(val: string): string {
@@ -47,45 +30,62 @@ export function initLangPicker(): Dispose {
   const search: HTMLInputElement = requiredEl("language-search", HTMLInputElement);
   const opts: HTMLElement = requiredEl("language-options", HTMLElement);
   const empty: HTMLElement = requiredEl("language-empty", HTMLElement);
-  const coll: Intl.Collator = new Intl.Collator("en", { sensitivity: "base" });
-  const langs: LangOption[] = LOCALES.map((code: string): LangOption => {
-    const native: string = fbNativeLangs[code] ?? langName(code, code);
-    const english: string = langName(code, "en");
-    return { code, native, english, search: normSearch(`${native} ${english} ${code}`) };
-  }).sort(
-    (left: LangOption, right: LangOption): number =>
-      coll.compare(left.english, right.english) || left.code.localeCompare(right.code),
-  );
+  let renderedLocale: Locale | undefined;
+  let langs: LangOption[] = [];
 
   const updateToggle: () => void = (): void => {
     const locale: Locale = curLang();
     for (const code of localeCodes) {
       code.textContent = locale.toUpperCase();
-      code.lang = locale;
+      code.lang = localeTag(locale);
     }
     for (const toggle of toggles) toggle.dataset.language = locale;
   };
 
   const btns = new Map<Locale, HTMLButtonElement>();
-  for (const lang of langs) {
+  for (const locale of LOCALES) {
     const btn: HTMLButtonElement = document.createElement("button");
     btn.type = "button";
     btn.className = "language-option";
-    btn.dataset.locale = lang.code;
+    btn.dataset.locale = locale;
     const nm: HTMLSpanElement = document.createElement("span");
-    nm.textContent = lang.native;
-    nm.lang = lang.code;
     nm.dir = "auto";
     const code: HTMLElement = document.createElement("small");
-    code.textContent = lang.code.toUpperCase();
+    code.textContent = locale.toUpperCase();
     code.dir = "ltr";
     btn.append(nm, code);
-    btns.set(lang.code, btn);
+    btns.set(locale, btn);
   }
 
   const renderLangs: () => void = (): void => {
     const query: string = normSearch(search.value.trim());
-    const cur: string = curLang();
+    const cur: Locale = curLang();
+    if (renderedLocale !== cur) {
+      const coll = new Intl.Collator(localeTag(cur), { sensitivity: "base" });
+      langs = LOCALES.map((code: Locale): LangOption => {
+        const { name, lang } = languageName(code, cur);
+        const native: string = languageName(code, code).name;
+        const english: string = languageName(code, "en").name;
+        return {
+          code,
+          name,
+          lang,
+          search: normSearch(`${name} ${native} ${english} ${code} ${localeTag(code)}`),
+        };
+      }).sort(
+        (left: LangOption, right: LangOption): number =>
+          coll.compare(left.name, right.name) || left.code.localeCompare(right.code),
+      );
+      for (const lang of langs) {
+        const label: HTMLSpanElement | null | undefined = btns
+          .get(lang.code)
+          ?.querySelector("span");
+        if (!label) continue;
+        label.textContent = lang.name;
+        label.lang = lang.lang;
+      }
+      renderedLocale = cur;
+    }
     const fragment: DocumentFragment = document.createDocumentFragment();
     for (const lang of langs) {
       const btn: HTMLButtonElement | undefined = btns.get(lang.code);

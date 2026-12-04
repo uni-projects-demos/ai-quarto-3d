@@ -57,7 +57,8 @@
     "gameWon": "{{player}} a c'hounez - al linenn c'hounit zo usskedet",
     "selectingAI": "{{player}} zo o c'hoari - o tibab ur pezh evit {{opponent}}...",
     "selectUser": "{{player}} zo o c'hoari - Dibabit ur pezh evit {{opponent}}...",
-    "selectUserYou": "C'hwi zo o c'hoari - Dibabit ur pezh evit {{opponent}}..."
+    "selectUserYou": "C'hwi zo o c'hoari - Dibabit ur pezh evit {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Pezh er c'hoari",
@@ -72,7 +73,11 @@
     "solid": "leun",
     "hollow": "kleuz",
     "green": "Gwer",
-    "white": "Gwenn"
+    "white": "Gwenn",
+    "blue": "glas",
+    "yellow": "melen",
+    "dark": "teñval",
+    "light": "sklaer"
   },
   "board": {
     "binary": "Taolenn binarel",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Enañ riskl dibab"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "C'hoarit da Quarto, ur c'hoari taol strategel 3D gant an naouegezh artifisiel. C'hoarit a-enep un den pe an AI, pe sellit ouzh daou AI o c'hoari, gant tri live diaester.",
+    "ogDescription": "C'hoarit da Quarto, ur c'hoari taol strategel 3D gant an naouegezh artifisiel. C'hoarit a-enep un den pe an AI, pe sellit ouzh daou AI o c'hoari, gant tri live diaester."
   },
   "language": {
     "label": "Yezh",
@@ -120,6 +125,8 @@
     "playTheme": "C'hoari gant {{theme}}",
     "loadError": "N'eo ket hegerz an tem.",
     "loading": "O kargañ an temoù...",
-    "empty": "N'eus tem hegerz ebet."
+    "empty": "N'eus tem hegerz ebet.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

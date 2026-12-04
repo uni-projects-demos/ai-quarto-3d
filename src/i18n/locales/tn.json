@@ -57,7 +57,8 @@
     "gameWon": "{{player}} o fentse - mola wa phenyo o bontshitswe",
     "selectingAI": "{{player}} o a tshameka - o tlhophela {{opponent}} seripa...",
     "selectUser": "{{player}} o a tshameka - tlhophela {{opponent}} seripa...",
-    "selectUserYou": "O a tshameka - tlhophela {{opponent}} seripa..."
+    "selectUserYou": "O a tshameka - tlhophela {{opponent}} seripa...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Seripa se se mo motshamekong",
@@ -72,7 +73,11 @@
     "solid": "tiile",
     "hollow": "sekoti",
     "green": "Tala",
-    "white": "Tshweu"
+    "white": "Tshweu",
+    "blue": "botala jwa loapi",
+    "yellow": "serolane",
+    "dark": "lefifi",
+    "light": "lesedi"
   },
   "board": {
     "binary": "Boto ya binary",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Tshuba kotsi ya tlhopho"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Tshameka Quarto, motshameko wa leano wa boto wa 3D o o dirisang AI. Tshameka le motho yo mongwe kgotsa AI, kgotsa lebelela AI e tshameka le AI, ka maemo a mararo a bothata.",
+    "ogDescription": "Tshameka Quarto, motshameko wa leano wa boto wa 3D o o dirisang AI. Tshameka le motho yo mongwe kgotsa AI, kgotsa lebelela AI e tshameka le AI, ka maemo a mararo a bothata."
   },
   "language": {
     "label": "Puo",
@@ -120,6 +125,8 @@
     "playTheme": "Tshameka ka {{theme}}",
     "loadError": "Setlhogo ga se yo.",
     "loading": "Go tsenya merero...",
-    "empty": "Ga go na ditlhogo tse di leng teng."
+    "empty": "Ga go na ditlhogo tse di leng teng.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

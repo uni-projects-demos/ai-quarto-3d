@@ -57,7 +57,8 @@
     "gameWon": "{{player}} jaalii - diidol jaaldugol hollitaama",
     "selectingAI": "{{player}} woni e fijaade - ina suɓa ɓoggol ngam {{opponent}}...",
     "selectUser": "{{player}} woni e fijaade - Suɓ ɓoggol ngam {{opponent}}...",
-    "selectUserYou": "A woni e fijaade - Suɓ ɓoggol ngam {{opponent}}..."
+    "selectUserYou": "A woni e fijaade - Suɓ ɓoggol ngam {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Ɓoggol e fijirde",
@@ -72,7 +73,11 @@
     "solid": "timmunde",
     "hollow": "hollaande",
     "green": "Haako",
-    "white": "Daneejo"
+    "white": "Daneejo",
+    "blue": "bulu",
+    "yellow": "oolɗo",
+    "dark": "niɓɓuɗo",
+    "light": "leelɗo"
   },
   "board": {
     "binary": "Alluwal binere",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Hurmim caɗeele cuɓol"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Fijir Quarto, fijirde 3D e dow taabal, huutornde AI. Fijir e neɗɗo walla AI, walla ndaar AI e AI, e leydiiji caɗeele tati.",
+    "ogDescription": "Fijir Quarto, fijirde 3D e dow taabal, huutornde AI. Fijir e neɗɗo walla AI, walla ndaar AI e AI, e leydiiji caɗeele tati."
   },
   "language": {
     "label": "Ɗemngal",
@@ -120,6 +125,8 @@
     "playTheme": "Fijo e {{theme}}",
     "loadError": "Toɓɓere alaa.",
     "loading": "Teme ɗee nana loowee...",
-    "empty": "Toɓɓe alaa."
+    "empty": "Toɓɓe alaa.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

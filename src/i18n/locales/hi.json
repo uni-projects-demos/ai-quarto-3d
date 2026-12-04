@@ -57,7 +57,8 @@
     "gameWon": "{{player}} जीत गया - विजयी रेखा हाइलाइट की गई",
     "selectingAI": "{{player}} खेल रहा है - {{opponent}} के लिए मोहरा चुन रहा है...",
     "selectUser": "{{player}} खेल रहा है - {{opponent}} के लिए मोहरा चुनें...",
-    "selectUserYou": "आप खेल रहे हैं - {{opponent}} के लिए मोहरा चुनें..."
+    "selectUserYou": "आप खेल रहे हैं - {{opponent}} के लिए मोहरा चुनें...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "खेल में मोहरा",
@@ -72,7 +73,11 @@
     "solid": "ठोस",
     "hollow": "खोखला",
     "green": "हरा",
-    "white": "सफ़ेद"
+    "white": "सफ़ेद",
+    "blue": "नीला",
+    "yellow": "पीला",
+    "dark": "गहरा",
+    "light": "हल्का"
   },
   "board": {
     "binary": "बाइनरी बोर्ड",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} थीम में खेलें",
     "loadError": "थीम उपलब्ध नहीं है।",
     "loading": "थीम लोड हो रही हैं...",
-    "empty": "कोई थीम उपलब्ध नहीं है।"
+    "empty": "कोई थीम उपलब्ध नहीं है।",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

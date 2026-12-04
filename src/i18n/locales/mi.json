@@ -57,7 +57,8 @@
     "gameWon": "Kua toa a {{player}} - kua miramirahia te rārangi toa",
     "selectingAI": "Kei te tākaro a {{player}} - e tīpako ana i tētahi wāhanga mā {{opponent}}...",
     "selectUser": "Kei te tākaro a {{player}} - Tīpakohia tētahi wāhanga mā {{opponent}}...",
-    "selectUserYou": "Kei te tākaro koe - Tīpakohia tētahi wāhanga mā {{opponent}}..."
+    "selectUserYou": "Kei te tākaro koe - Tīpakohia tētahi wāhanga mā {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Wāhanga e tākaro ana",
@@ -72,7 +73,11 @@
     "solid": "mārō",
     "hollow": "kōhao",
     "green": "Kākāriki",
-    "white": "Mā"
+    "white": "Mā",
+    "blue": "kikorangi",
+    "yellow": "kōwhai",
+    "dark": "uri",
+    "light": "mārama"
   },
   "board": {
     "binary": "Papa tāhūrua",
@@ -120,6 +125,8 @@
     "playTheme": "Tākaro ki {{theme}}",
     "loadError": "Kāore te kaupapa i te wātea.",
     "loading": "Kei te uta i ngā kaupapa...",
-    "empty": "Kāore he kaupapa e wātea ana."
+    "empty": "Kāore he kaupapa e wātea ana.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

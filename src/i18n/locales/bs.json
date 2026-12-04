@@ -57,7 +57,8 @@
     "gameWon": "{{player}} pobjeđuje - pobjednička linija je istaknuta",
     "selectingAI": "{{player}} igra - bira figuru za {{opponent}}...",
     "selectUser": "{{player}} igra - Izaberi figuru za {{opponent}}...",
-    "selectUserYou": "Ti igraš - Izaberi figuru za {{opponent}}..."
+    "selectUserYou": "Ti igraš - Izaberi figuru za {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Figura u igri",
@@ -72,7 +73,11 @@
     "solid": "puna",
     "hollow": "šuplja",
     "green": "Zelena",
-    "white": "Bijela"
+    "white": "Bijela",
+    "blue": "plavo",
+    "yellow": "žuto",
+    "dark": "tamno",
+    "light": "svijetlo"
   },
   "board": {
     "binary": "Binarna ploča",
@@ -120,6 +125,8 @@
     "playTheme": "Igraj s temom {{theme}}",
     "loadError": "Tema nije dostupna.",
     "loading": "Učitavanje tema...",
-    "empty": "Nema dostupnih tema."
+    "empty": "Nema dostupnih tema.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

@@ -57,7 +57,8 @@
     "gameWon": "{{player}} yutdi - yutuq chizig‘i ajratib ko‘rsatildi",
     "selectingAI": "{{player}} o‘ynamoqda - {{opponent}} uchun dona tanlamoqda...",
     "selectUser": "{{player}} o‘ynamoqda - {{opponent}} uchun dona tanlang...",
-    "selectUserYou": "Siz o‘ynamoqdasiz - {{opponent}} uchun dona tanlang..."
+    "selectUserYou": "Siz o‘ynamoqdasiz - {{opponent}} uchun dona tanlang...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "O‘yindagi dona",
@@ -72,7 +73,11 @@
     "solid": "yaxlit",
     "hollow": "kovak",
     "green": "Yashil",
-    "white": "Oq"
+    "white": "Oq",
+    "blue": "ko‘k",
+    "yellow": "sariq",
+    "dark": "to‘q",
+    "light": "och"
   },
   "board": {
     "binary": "Ikkilik taxta",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Tanlash xavfini yoqish"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Sun’iy intellektga ega 3D strategik stol o‘yini Quarto’ni o‘ynang. Boshqa inson yoki AIga qarshi o‘ynang yoxud AI va AI o‘yinini tomosha qiling. Uchta qiyinlik darajasi mavjud.",
+    "ogDescription": "Sun’iy intellektga ega 3D strategik stol o‘yini Quarto’ni o‘ynang. Boshqa inson yoki AIga qarshi o‘ynang yoxud AI va AI o‘yinini tomosha qiling. Uchta qiyinlik darajasi mavjud."
   },
   "language": {
     "label": "Til",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} mavzusida o‘ynash",
     "loadError": "Mavzu mavjud emas.",
     "loading": "Mavzular yuklanmoqda...",
-    "empty": "Mavzular mavjud emas."
+    "empty": "Mavzular mavjud emas.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

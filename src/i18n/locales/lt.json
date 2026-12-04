@@ -57,7 +57,8 @@
     "gameWon": "{{player}} laimi - laiminti linija paryškinta",
     "selectingAI": "{{player}} žaidžia - renka figūrą žaidėjui {{opponent}}...",
     "selectUser": "{{player}} žaidžia - Pasirinkite figūrą žaidėjui {{opponent}}...",
-    "selectUserYou": "Jūs žaidžiate - Pasirinkite figūrą žaidėjui {{opponent}}..."
+    "selectUserYou": "Jūs žaidžiate - Pasirinkite figūrą žaidėjui {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Figūra žaidime",
@@ -72,7 +73,11 @@
     "solid": "pilnavidurė",
     "hollow": "tuščiavidurė",
     "green": "Žalia",
-    "white": "Balta"
+    "white": "Balta",
+    "blue": "mėlyna",
+    "yellow": "geltona",
+    "dark": "tamsi",
+    "light": "šviesi"
   },
   "board": {
     "binary": "Dvejetainė lenta",
@@ -120,6 +125,8 @@
     "playTheme": "Žaisti su tema {{theme}}",
     "loadError": "Tema nepasiekiama.",
     "loading": "Įkeliamos temos...",
-    "empty": "Temų nėra."
+    "empty": "Temų nėra.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

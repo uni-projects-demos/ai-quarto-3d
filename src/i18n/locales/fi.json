@@ -57,7 +57,8 @@
     "gameWon": "{{player}} voittaa - voittava linja korostettu",
     "selectingAI": "{{player}} pelaa - valitsee nappulan pelaajalle {{opponent}}...",
     "selectUser": "{{player}} pelaa - Valitse nappula pelaajalle {{opponent}}...",
-    "selectUserYou": "Sinä pelaat - Valitse nappula pelaajalle {{opponent}}..."
+    "selectUserYou": "Sinä pelaat - Valitse nappula pelaajalle {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Pelissä oleva nappula",
@@ -72,7 +73,11 @@
     "solid": "umpinainen",
     "hollow": "ontto",
     "green": "Vihreä",
-    "white": "Valkoinen"
+    "white": "Valkoinen",
+    "blue": "sininen",
+    "yellow": "keltainen",
+    "dark": "tumma",
+    "light": "vaalea"
   },
   "board": {
     "binary": "Binäärilauta",
@@ -120,6 +125,8 @@
     "playTheme": "Pelaa teemalla {{theme}}",
     "loadError": "Teema ei ole saatavilla.",
     "loading": "Ladataan teemoja...",
-    "empty": "Teemoja ei ole saatavilla."
+    "empty": "Teemoja ei ole saatavilla.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

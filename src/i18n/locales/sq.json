@@ -57,7 +57,8 @@
     "gameWon": "{{player}} fiton - vija fituese u theksua",
     "selectingAI": "{{player}} po luan - po zgjedh një gur për {{opponent}}...",
     "selectUser": "{{player}} po luan - Zgjidh një gur për {{opponent}}...",
-    "selectUserYou": "Ti po luan - Zgjidh një gur për {{opponent}}..."
+    "selectUserYou": "Ti po luan - Zgjidh një gur për {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Guri në lojë",
@@ -72,7 +73,11 @@
     "solid": "i plotë",
     "hollow": "i zbrazët",
     "green": "Jeshile",
-    "white": "E bardhë"
+    "white": "E bardhë",
+    "blue": "blu",
+    "yellow": "e verdhë",
+    "dark": "e errët",
+    "light": "e çelët"
   },
   "board": {
     "binary": "Tabela binare",
@@ -120,6 +125,8 @@
     "playTheme": "Luaj me temën {{theme}}",
     "loadError": "Tema nuk është e disponueshme.",
     "loading": "Po ngarkohen temat...",
-    "empty": "Nuk ka tema të disponueshme."
+    "empty": "Nuk ka tema të disponueshme.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

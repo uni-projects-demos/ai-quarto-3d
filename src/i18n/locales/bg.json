@@ -57,7 +57,8 @@
     "gameWon": "{{player}} печели - печелившата линия е подчертана",
     "selectingAI": "{{player}} играе - избира фигура за {{opponent}}...",
     "selectUser": "{{player}} играе - Избери фигура за {{opponent}}...",
-    "selectUserYou": "Ти играеш - Избери фигура за {{opponent}}..."
+    "selectUserYou": "Ти играеш - Избери фигура за {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Фигура в игра",
@@ -72,7 +73,11 @@
     "solid": "плътна",
     "hollow": "куха",
     "green": "Зелено",
-    "white": "Бяло"
+    "white": "Бяло",
+    "blue": "син",
+    "yellow": "жълт",
+    "dark": "тъмен",
+    "light": "светъл"
   },
   "board": {
     "binary": "Двоична дъска",
@@ -120,6 +125,8 @@
     "playTheme": "Играй с тема {{theme}}",
     "loadError": "Темата е недостъпна.",
     "loading": "Зареждане на темите...",
-    "empty": "Няма налични теми."
+    "empty": "Няма налични теми.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

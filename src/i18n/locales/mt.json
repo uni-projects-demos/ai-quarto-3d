@@ -57,7 +57,8 @@
     "gameWon": "{{player}} jirbaħ - il-linja rebbieħa enfasizzata",
     "selectingAI": "{{player}} qed jilgħab - jagħżel biċċa għal {{opponent}}...",
     "selectUser": "{{player}} qed jilgħab - Agħżel biċċa għal {{opponent}}...",
-    "selectUserYou": "Int qed tilgħab - Agħżel biċċa għal {{opponent}}..."
+    "selectUserYou": "Int qed tilgħab - Agħżel biċċa għal {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Biċċa fil-logħba",
@@ -72,7 +73,11 @@
     "solid": "solida",
     "hollow": "vojta",
     "green": "Aħdar",
-    "white": "Abjad"
+    "white": "Abjad",
+    "blue": "blu",
+    "yellow": "isfar",
+    "dark": "skur",
+    "light": "ċar"
   },
   "board": {
     "binary": "Bord binarju",
@@ -120,6 +125,8 @@
     "playTheme": "Ilgħab bit-tema {{theme}}",
     "loadError": "It-tema mhijiex disponibbli.",
     "loading": "Qed jitgħabbew it-temi...",
-    "empty": "M'hemmx temi disponibbli."
+    "empty": "M'hemmx temi disponibbli.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

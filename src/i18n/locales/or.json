@@ -57,7 +57,8 @@
     "gameWon": "{{player}} ଜିତିଲେ - ବିଜୟୀ ରେଖା ହାଇଲାଇଟ୍ ହେଲା",
     "selectingAI": "{{player}} ଖେଳୁଛନ୍ତି - {{opponent}} ପାଇଁ ଗୋଟି ବାଛୁଛନ୍ତି...",
     "selectUser": "{{player}} ଖେଳୁଛନ୍ତି - {{opponent}} ପାଇଁ ଗୋଟି ବାଛନ୍ତୁ...",
-    "selectUserYou": "ଆପଣ ଖେଳୁଛନ୍ତି - {{opponent}} ପାଇଁ ଗୋଟି ବାଛନ୍ତୁ..."
+    "selectUserYou": "ଆପଣ ଖେଳୁଛନ୍ତି - {{opponent}} ପାଇଁ ଗୋଟି ବାଛନ୍ତୁ...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "ଖେଳରେ ଗୋଟି",
@@ -72,7 +73,11 @@
     "solid": "ଘନ",
     "hollow": "ଫମ୍ପା",
     "green": "ସବୁଜ",
-    "white": "ଧଳା"
+    "white": "ଧଳା",
+    "blue": "ନୀଳ",
+    "yellow": "ହଳଦିଆ",
+    "dark": "ଗାଢ଼",
+    "light": "ହାଲୁକା"
   },
   "board": {
     "binary": "ବାଇନାରି ବୋର୍ଡ",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} ଥିମ୍‌ରେ ଖେଳନ୍ତୁ",
     "loadError": "ଥିମ୍ ଉପଲବ୍ଧ ନାହିଁ।",
     "loading": "ଥିମ୍‌ଗୁଡ଼ିକ ଲୋଡ୍ ହେଉଛି...",
-    "empty": "କୌଣସି ଥିମ୍ ଉପଲବ୍ଧ ନାହିଁ।"
+    "empty": "କୌଣସି ଥିମ୍ ଉପଲବ୍ଧ ନାହିଁ।",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

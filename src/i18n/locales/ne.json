@@ -57,7 +57,8 @@
     "gameWon": "{{player}} ले जित्यो - जित्ने रेखा हाइलाइट गरिएको छ",
     "selectingAI": "{{player}} खेल्दैछ - {{opponent}} का लागि गोटी छान्दैछ...",
     "selectUser": "{{player}} खेल्दैछ - {{opponent}} का लागि गोटी छान्नुहोस्...",
-    "selectUserYou": "तपाईं खेल्दै हुनुहुन्छ - {{opponent}} का लागि गोटी छान्नुहोस्..."
+    "selectUserYou": "तपाईं खेल्दै हुनुहुन्छ - {{opponent}} का लागि गोटी छान्नुहोस्...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "खेलमा रहेको गोटी",
@@ -72,7 +73,11 @@
     "solid": "ठोस",
     "hollow": "खोक्रो",
     "green": "हरियो",
-    "white": "सेतो"
+    "white": "सेतो",
+    "blue": "नीलो",
+    "yellow": "पहेंलो",
+    "dark": "गाढा",
+    "light": "हल्का"
   },
   "board": {
     "binary": "बाइनरी बोर्ड",
@@ -100,8 +105,8 @@
     "turnRiskOn": "चयन जोखिम खोल्नुहोस्"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "कृत्रिम बुद्धिमत्ता भएको त्रिआयामिक रणनीतिक बोर्ड खेल Quarto खेल्नुहोस्। अर्को व्यक्ति वा AI विरुद्ध खेल्नुहोस्, वा AI विरुद्ध AI खेल हेर्नुहोस्। कठिनाइका तीन स्तर छन्।",
+    "ogDescription": "कृत्रिम बुद्धिमत्ता भएको त्रिआयामिक रणनीतिक बोर्ड खेल Quarto खेल्नुहोस्। अर्को व्यक्ति वा AI विरुद्ध खेल्नुहोस्, वा AI विरुद्ध AI खेल हेर्नुहोस्। कठिनाइका तीन स्तर छन्।"
   },
   "language": {
     "label": "भाषा",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} थिममा खेल्नुहोस्",
     "loadError": "थिम उपलब्ध छैन।",
     "loading": "थिमहरू लोड हुँदैछन्...",
-    "empty": "कुनै थिम उपलब्ध छैन।"
+    "empty": "कुनै थिम उपलब्ध छैन।",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

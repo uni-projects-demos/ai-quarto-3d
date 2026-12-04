@@ -57,7 +57,8 @@
     "gameWon": "{{player}} irabazle - garaipen-lerroa nabarmenduta",
     "selectingAI": "{{player}} jokatzen ari da - {{opponent}} jokalariarentzat pieza bat hautatzen...",
     "selectUser": "{{player}} jokatzen ari da - Hautatu pieza bat {{opponent}} jokalariarentzat...",
-    "selectUserYou": "Zu jokatzen ari zara - Hautatu pieza bat {{opponent}} jokalariarentzat..."
+    "selectUserYou": "Zu jokatzen ari zara - Hautatu pieza bat {{opponent}} jokalariarentzat...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Jokoan dagoen pieza",
@@ -72,7 +73,11 @@
     "solid": "trinkoa",
     "hollow": "hutsa",
     "green": "Berdea",
-    "white": "Zuria"
+    "white": "Zuria",
+    "blue": "urdina",
+    "yellow": "horia",
+    "dark": "iluna",
+    "light": "argia"
   },
   "board": {
     "binary": "Taula bitarra",
@@ -120,6 +125,8 @@
     "playTheme": "Jokatu {{theme}} gaiarekin",
     "loadError": "Gaia ez dago erabilgarri.",
     "loading": "Gaiak kargatzen...",
-    "empty": "Ez dago gai erabilgarririk."
+    "empty": "Ez dago gai erabilgarririk.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

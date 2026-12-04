@@ -57,7 +57,8 @@
     "gameWon": "{{player}} võidab - võiduliin on esile tõstetud",
     "selectingAI": "{{player}} mängib - valib nupu mängijale {{opponent}}...",
     "selectUser": "{{player}} mängib - Vali nupp mängijale {{opponent}}...",
-    "selectUserYou": "Sina mängid - Vali nupp mängijale {{opponent}}..."
+    "selectUserYou": "Sina mängid - Vali nupp mängijale {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Mängus olev nupp",
@@ -72,7 +73,11 @@
     "solid": "täidetud",
     "hollow": "õõnes",
     "green": "Roheline",
-    "white": "Valge"
+    "white": "Valge",
+    "blue": "sinine",
+    "yellow": "kollane",
+    "dark": "tume",
+    "light": "hele"
   },
   "board": {
     "binary": "Binaarlaud",
@@ -120,6 +125,8 @@
     "playTheme": "Mängi teemaga {{theme}}",
     "loadError": "Teema pole saadaval.",
     "loading": "Teemade laadimine...",
-    "empty": "Ühtegi teemat pole saadaval."
+    "empty": "Ühtegi teemat pole saadaval.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

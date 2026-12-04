@@ -57,7 +57,8 @@
     "gameWon": "{{player}} menang - garis kemenangan disorot",
     "selectingAI": "{{player}} sedang bermain - memilih bidak untuk {{opponent}}...",
     "selectUser": "{{player}} sedang bermain - Pilih bidak untuk {{opponent}}...",
-    "selectUserYou": "Anda sedang bermain - Pilih bidak untuk {{opponent}}..."
+    "selectUserYou": "Anda sedang bermain - Pilih bidak untuk {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Bidak dalam permainan",
@@ -72,7 +73,11 @@
     "solid": "padat",
     "hollow": "berongga",
     "green": "Hijau",
-    "white": "Putih"
+    "white": "Putih",
+    "blue": "biru",
+    "yellow": "kuning",
+    "dark": "gelap",
+    "light": "terang"
   },
   "board": {
     "binary": "Papan biner",
@@ -120,6 +125,8 @@
     "playTheme": "Main dengan {{theme}}",
     "loadError": "Tema tidak tersedia.",
     "loading": "Memuat tema...",
-    "empty": "Tidak ada tema tersedia."
+    "empty": "Tidak ada tema tersedia.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

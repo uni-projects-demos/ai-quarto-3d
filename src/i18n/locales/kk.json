@@ -57,7 +57,8 @@
     "gameWon": "{{player}} жеңді — жеңіс сызығы ерекшеленді",
     "selectingAI": "{{player}} ойнап жатыр — {{opponent}} үшін фигура таңдап жатыр...",
     "selectUser": "{{player}} ойнап жатыр — {{opponent}} үшін фигура таңдаңыз...",
-    "selectUserYou": "Сіз ойнап жатырсыз — {{opponent}} үшін фигура таңдаңыз..."
+    "selectUserYou": "Сіз ойнап жатырсыз — {{opponent}} үшін фигура таңдаңыз...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Ойындағы фигура",
@@ -72,7 +73,11 @@
     "solid": "тұтас",
     "hollow": "қуыс",
     "green": "Жасыл",
-    "white": "Ақ"
+    "white": "Ақ",
+    "blue": "көк",
+    "yellow": "сары",
+    "dark": "күңгірт",
+    "light": "ашық"
   },
   "board": {
     "binary": "Екілік тақта",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Таңдау тәуекелін қосу"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Quarto — жасанды интеллекті бар 3D стратегиялық үстел ойыны. Басқа адамға немесе AI-ға қарсы ойнаңыз, не AI мен AI ойынын көріңіз. Үш қиындық деңгейі бар.",
+    "ogDescription": "Quarto — жасанды интеллекті бар 3D стратегиялық үстел ойыны. Басқа адамға немесе AI-ға қарсы ойнаңыз, не AI мен AI ойынын көріңіз. Үш қиындық деңгейі бар."
   },
   "language": {
     "label": "Тіл",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} тақырыбымен ойнау",
     "loadError": "Тақырып қолжетімсіз.",
     "loading": "Тақырыптар жүктелуде...",
-    "empty": "Қолжетімді тақырыптар жоқ."
+    "empty": "Қолжетімді тақырыптар жоқ.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

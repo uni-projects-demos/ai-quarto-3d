@@ -57,7 +57,8 @@
     "gameWon": "{{player}} wint - winnende lijn gemarkeerd",
     "selectingAI": "{{player}} speelt - selecteert een stuk voor {{opponent}}...",
     "selectUser": "{{player}} speelt - Selecteer een stuk voor {{opponent}}...",
-    "selectUserYou": "Jij speelt - Selecteer een stuk voor {{opponent}}..."
+    "selectUserYou": "Jij speelt - Selecteer een stuk voor {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Stuk in het spel",
@@ -72,7 +73,11 @@
     "solid": "massief",
     "hollow": "hol",
     "green": "Groen",
-    "white": "Wit"
+    "white": "Wit",
+    "blue": "blauw",
+    "yellow": "geel",
+    "dark": "donker",
+    "light": "licht"
   },
   "board": {
     "binary": "Binair bord",
@@ -120,6 +125,8 @@
     "playTheme": "Speel met {{theme}}",
     "loadError": "Thema niet beschikbaar.",
     "loading": "Thema’s laden...",
-    "empty": "Geen thema's beschikbaar."
+    "empty": "Geen thema's beschikbaar.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

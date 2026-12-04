@@ -57,7 +57,8 @@
     "gameWon": "{{player}}-ը հաղթեց՝ հաղթական գիծը ընդգծված է",
     "selectingAI": "{{player}}-ը խաղում է՝ ընտրելով խաղաքար {{opponent}}-ի համար...",
     "selectUser": "{{player}}-ը խաղում է՝ ընտրեք խաղաքար {{opponent}}-ի համար...",
-    "selectUserYou": "Դուք խաղում եք՝ ընտրեք խաղաքար {{opponent}}-ի համար..."
+    "selectUserYou": "Դուք խաղում եք՝ ընտրեք խաղաքար {{opponent}}-ի համար...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Խաղաքարը խաղի մեջ է",
@@ -72,7 +73,11 @@
     "solid": "լի",
     "hollow": "խոռոչ",
     "green": "Կանաչ",
-    "white": "Սպիտակ"
+    "white": "Սպիտակ",
+    "blue": "կապույտ",
+    "yellow": "դեղին",
+    "dark": "մուգ",
+    "light": "բաց"
   },
   "board": {
     "binary": "Երկուական տախտակ",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Միացնել ընտրության ռիսկը"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Խաղացեք Quarto՝ արհեստական բանականությամբ եռաչափ ռազմավարական սեղանի խաղ։ Խաղացեք մեկ այլ մարդու կամ ԱԲ-ի դեմ, կամ դիտեք ԱԲ-ն ընդդեմ ԱԲ-ի՝ դժվարության երեք մակարդակով։",
+    "ogDescription": "Խաղացեք Quarto՝ արհեստական բանականությամբ եռաչափ ռազմավարական սեղանի խաղ։ Խաղացեք մեկ այլ մարդու կամ ԱԲ-ի դեմ, կամ դիտեք ԱԲ-ն ընդդեմ ԱԲ-ի՝ դժվարության երեք մակարդակով։"
   },
   "language": {
     "label": "Լեզու",
@@ -120,6 +125,8 @@
     "playTheme": "Խաղալ {{theme}} թեմայով",
     "loadError": "Թեման հասանելի չէ։",
     "loading": "Թեմաների բեռնում...",
-    "empty": "Հասանելի թեմաներ չկան։"
+    "empty": "Հասանելի թեմաներ չկան։",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

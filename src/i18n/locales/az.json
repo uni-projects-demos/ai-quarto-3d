@@ -57,7 +57,8 @@
     "gameWon": "{{player}} qalib gəlir - qalib xətt vurğulanıb",
     "selectingAI": "{{player}} oynayır - {{opponent}} üçün fiqur seçir...",
     "selectUser": "{{player}} oynayır - {{opponent}} üçün fiqur seçin...",
-    "selectUserYou": "Siz oynayırsınız - {{opponent}} üçün fiqur seçin..."
+    "selectUserYou": "Siz oynayırsınız - {{opponent}} üçün fiqur seçin...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Oyundakı fiqur",
@@ -72,7 +73,11 @@
     "solid": "bütöv",
     "hollow": "içi boş",
     "green": "Yaşıl",
-    "white": "Ağ"
+    "white": "Ağ",
+    "blue": "mavi",
+    "yellow": "sarı",
+    "dark": "tünd",
+    "light": "açıq"
   },
   "board": {
     "binary": "İkilik lövhə",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Seçim riskini aç"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Quarto süni intellektli 3D strategiya stolüstü oyunudur. İnsan insana qarşı, insan süni intellektə qarşı və süni intellekt süni intellektə qarşı oynaya bilər. Üç çətinlik səviyyəsi mövcuddur.",
+    "ogDescription": "Quarto süni intellektli 3D strategiya stolüstü oyunudur. İnsan insana qarşı, insan süni intellektə qarşı və süni intellekt süni intellektə qarşı oynaya bilər. Üç çətinlik səviyyəsi mövcuddur."
   },
   "language": {
     "label": "Dil",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} mövzusu ilə oyna",
     "loadError": "Mövzu əlçatan deyil.",
     "loading": "Mövzular yüklənir...",
-    "empty": "Əlçatan mövzu yoxdur."
+    "empty": "Əlçatan mövzu yoxdur.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

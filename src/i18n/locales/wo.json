@@ -57,7 +57,8 @@
     "gameWon": "{{player}} dafa ndam - rëddum ndam bi feeñal na",
     "selectingAI": "{{player}} ngi po - di tànnal {{opponent}} dog...",
     "selectUser": "{{player}} ngi po - tànnal {{opponent}} dog...",
-    "selectUserYou": "Yaw nga ngi po - tànnal {{opponent}} dog..."
+    "selectUserYou": "Yaw nga ngi po - tànnal {{opponent}} dog...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Dog bi ci po",
@@ -72,7 +73,11 @@
     "solid": "dëgër",
     "hollow": "am pax",
     "green": "Wërte",
-    "white": "Weex"
+    "white": "Weex",
+    "blue": "bulaa",
+    "yellow": "wuusu",
+    "dark": "lëndëm",
+    "light": "leer"
   },
   "board": {
     "binary": "Taabal binari",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Tàkk risku tànn"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Fo Quarto, po bu 3D ci tablo ak xel mu ñu sos (AI). Fo ak beneen nit walla ak AI, walla seetaan AI di fo ak AI, ci ñetti tolluwaayi jafe-jafe.",
+    "ogDescription": "Fo Quarto, po bu 3D ci tablo ak xel mu ñu sos (AI). Fo ak beneen nit walla ak AI, walla seetaan AI di fo ak AI, ci ñetti tolluwaayi jafe-jafe."
   },
   "language": {
     "label": "Làkk",
@@ -120,6 +125,8 @@
     "playTheme": "Fo ak {{theme}}",
     "loadError": "Tomb bi amul.",
     "loading": "Yebum tema yi...",
-    "empty": "Amul benn tomb."
+    "empty": "Amul benn tomb.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

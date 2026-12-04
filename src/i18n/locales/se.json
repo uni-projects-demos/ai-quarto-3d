@@ -57,7 +57,8 @@
     "gameWon": "{{player}} vuoitá - vuoitolinnjá lea merkejuvvon",
     "selectingAI": "{{player}} speallá - vállje bihtá {{opponent}}:ii...",
     "selectUser": "{{player}} speallá - vállje bihtá {{opponent}}:ii...",
-    "selectUserYou": "Don spealat - vállje bihtá {{opponent}}:ii..."
+    "selectUserYou": "Don spealat - vállje bihtá {{opponent}}:ii...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Bihttá spealus",
@@ -72,7 +73,11 @@
     "solid": "gitta",
     "hollow": "ráigi",
     "green": "Ruoná",
-    "white": "Vielgat"
+    "white": "Vielgat",
+    "blue": "alit",
+    "yellow": "fiskat",
+    "dark": "seavdnjat",
+    "light": "čuovgat"
   },
   "board": {
     "binary": "Binára fiellu",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Bija válljenriska ala"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Speala Quarto, 3D strategiijaspeallu mainna lea dahkatáhtolaš jierbmi (AI). Speala nuppi olbmo dahje AI vuostá, dahje geahča AI vuostá AI. Golbma váttisvuođadási.",
+    "ogDescription": "Speala Quarto, 3D strategiijaspeallu mainna lea dahkatáhtolaš jierbmi (AI). Speala nuppi olbmo dahje AI vuostá, dahje geahča AI vuostá AI. Golbma váttisvuođadási."
   },
   "language": {
     "label": "Giella",
@@ -120,6 +125,8 @@
     "playTheme": "Speala fáttáin {{theme}}",
     "loadError": "Fáddá ii leat olámuttus.",
     "loading": "Viežžá fáttáid...",
-    "empty": "Fáttát eai leat olámuttus."
+    "empty": "Fáttát eai leat olámuttus.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

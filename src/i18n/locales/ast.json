@@ -57,7 +57,8 @@
     "gameWon": "{{player}} gana - llinia ganadora resaltada",
     "selectingAI": "{{player}} ta xugando - escoyendo una pieza pa {{opponent}}...",
     "selectUser": "{{player}} ta xugando - Escueyi una pieza pa {{opponent}}...",
-    "selectUserYou": "Tas xugando - Escueyi una pieza pa {{opponent}}..."
+    "selectUserYou": "Tas xugando - Escueyi una pieza pa {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Pieza en xuegu",
@@ -72,7 +73,11 @@
     "solid": "macizu",
     "hollow": "buecu",
     "green": "Verde",
-    "white": "Blancu"
+    "white": "Blancu",
+    "blue": "azul",
+    "yellow": "mariellu",
+    "dark": "escuru",
+    "light": "claru"
   },
   "board": {
     "binary": "Tableru binariu",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Activar el riesgu de seleición"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Xuega a Quarto, un xuegu de mesa 3D d'estratexa con intelixencia artificial. Xuega contra otra persona o contra la IA, o mira una partida de IA contra IA, con tres niveles de dificultá.",
+    "ogDescription": "Xuega a Quarto, un xuegu de mesa 3D d'estratexa con intelixencia artificial. Xuega contra otra persona o contra la IA, o mira una partida de IA contra IA, con tres niveles de dificultá."
   },
   "language": {
     "label": "Llingua",
@@ -120,6 +125,8 @@
     "playTheme": "Xugar con {{theme}}",
     "loadError": "El tema nun ta disponible.",
     "loading": "Cargando temes...",
-    "empty": "Nun hai temes disponibles."
+    "empty": "Nun hai temes disponibles.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

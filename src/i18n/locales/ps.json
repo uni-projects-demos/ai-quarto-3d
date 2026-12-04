@@ -57,7 +57,8 @@
     "gameWon": "{{player}} وګټله - د بریا کرښه روښانه شوې",
     "selectingAI": "{{player}} لوبه کوي - د {{opponent}} لپاره مهره ټاکي...",
     "selectUser": "{{player}} لوبه کوي - د {{opponent}} لپاره مهره وټاکئ...",
-    "selectUserYou": "تاسو لوبه کوئ - د {{opponent}} لپاره مهره وټاکئ..."
+    "selectUserYou": "تاسو لوبه کوئ - د {{opponent}} لپاره مهره وټاکئ...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "په لوبه کې مهره",
@@ -72,7 +73,11 @@
     "solid": "کلک",
     "hollow": "تش",
     "green": "شین",
-    "white": "سپین"
+    "white": "سپین",
+    "blue": "آبي",
+    "yellow": "زېړ",
+    "dark": "تیاره",
+    "light": "روښانه"
   },
   "board": {
     "binary": "باینري تخته",
@@ -100,8 +105,8 @@
     "turnRiskOn": "د ټاکنې خطر چالان کړئ"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Quarto ولوبوئ، د مصنوعي ځیرکتیا سره درې‌بعدي ستراتیژیک بورډ لوبه. له بل کس یا AI سره لوبه وکړئ، یا د AI او AI لوبه وګورئ، د ستونزمنتیا په درې کچو کې.",
+    "ogDescription": "Quarto ولوبوئ، د مصنوعي ځیرکتیا سره درې‌بعدي ستراتیژیک بورډ لوبه. له بل کس یا AI سره لوبه وکړئ، یا د AI او AI لوبه وګورئ، د ستونزمنتیا په درې کچو کې."
   },
   "language": {
     "label": "ژبه",
@@ -120,6 +125,8 @@
     "playTheme": "په {{theme}} بڼه کې ولوبېږئ",
     "loadError": "بڼه نشته.",
     "loading": "موضوعات پورته کېږي...",
-    "empty": "هیڅ بڼه نشته."
+    "empty": "هیڅ بڼه نشته.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

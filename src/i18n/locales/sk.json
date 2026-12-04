@@ -57,7 +57,8 @@
     "gameWon": "{{player}} vyhráva - víťazná línia zvýraznená",
     "selectingAI": "{{player}} hrá - vyberá figúrku pre {{opponent}}...",
     "selectUser": "{{player}} hrá - Vyber figúrku pre {{opponent}}...",
-    "selectUserYou": "Hráš - Vyber figúrku pre {{opponent}}..."
+    "selectUserYou": "Hráš - Vyber figúrku pre {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Figúrka v hre",
@@ -72,7 +73,11 @@
     "solid": "plná",
     "hollow": "dutá",
     "green": "Zelená",
-    "white": "Biela"
+    "white": "Biela",
+    "blue": "modrý",
+    "yellow": "žltý",
+    "dark": "tmavý",
+    "light": "svetlý"
   },
   "board": {
     "binary": "Binárna doska",
@@ -120,6 +125,8 @@
     "playTheme": "Hrať s motívom {{theme}}",
     "loadError": "Motív nie je dostupný.",
     "loading": "Načítavajú sa témy...",
-    "empty": "Nie sú dostupné žiadne motívy."
+    "empty": "Nie sú dostupné žiadne motívy.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

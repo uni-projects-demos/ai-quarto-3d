@@ -57,7 +57,8 @@
     "gameWon": "{{player}} genyen - liy gagnan an make",
     "selectingAI": "{{player}} ap jwe - l ap chwazi yon pyès pou {{opponent}}...",
     "selectUser": "{{player}} ap jwe - Chwazi yon pyès pou {{opponent}}...",
-    "selectUserYou": "W ap jwe - Chwazi yon pyès pou {{opponent}}..."
+    "selectUserYou": "W ap jwe - Chwazi yon pyès pou {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Pyès an jwèt",
@@ -72,7 +73,11 @@
     "solid": "plen",
     "hollow": "kre",
     "green": "Vèt",
-    "white": "Blan"
+    "white": "Blan",
+    "blue": "ble",
+    "yellow": "jòn",
+    "dark": "fonse",
+    "light": "klè"
   },
   "board": {
     "binary": "Tablo binè",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Limen risk seleksyon"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Jwe Quarto, yon jwèt tablo estrateji an 3D ak entèlijans atifisyèl. Jwe kont yon lòt moun oswa IA a, oswa gade IA kont IA, ak twa nivo difikilte.",
+    "ogDescription": "Jwe Quarto, yon jwèt tablo estrateji an 3D ak entèlijans atifisyèl. Jwe kont yon lòt moun oswa IA a, oswa gade IA kont IA, ak twa nivo difikilte."
   },
   "language": {
     "label": "Lang",
@@ -120,6 +125,8 @@
     "playTheme": "Jwe ak {{theme}}",
     "loadError": "Tèm pa disponib.",
     "loading": "Chajman tèm yo...",
-    "empty": "Pa gen tèm disponib."
+    "empty": "Pa gen tèm disponib.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

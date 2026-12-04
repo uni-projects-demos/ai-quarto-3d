@@ -57,7 +57,8 @@
     "gameWon": "{{player}} 勝出 - 勝利連線已標示",
     "selectingAI": "{{player}} 玩緊 - 幫 {{opponent}} 揀棋子...",
     "selectUser": "{{player}} 玩緊 - 幫 {{opponent}} 揀一隻棋子...",
-    "selectUserYou": "你玩緊 - 幫 {{opponent}} 揀一隻棋子..."
+    "selectUserYou": "你玩緊 - 幫 {{opponent}} 揀一隻棋子...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "遊戲中棋子",
@@ -72,7 +73,11 @@
     "solid": "實心",
     "hollow": "空心",
     "green": "綠色",
-    "white": "白色"
+    "white": "白色",
+    "blue": "藍色",
+    "yellow": "黃色",
+    "dark": "深色",
+    "light": "淺色"
   },
   "board": {
     "binary": "二進制棋盤",
@@ -120,6 +125,8 @@
     "playTheme": "用{{theme}}主題玩",
     "loadError": "主題用唔到。",
     "loading": "載入緊主題...",
-    "empty": "冇可用嘅主題。"
+    "empty": "冇可用嘅主題。",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

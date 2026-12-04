@@ -57,7 +57,8 @@
     "gameWon": "{{player}} еңде - еңеү һыҙығы билдәләнгән",
     "selectingAI": "{{player}} уйнай - {{opponent}} өсөн фигура һайлай...",
     "selectUser": "{{player}} уйнай - {{opponent}} өсөн фигура һайлағыҙ...",
-    "selectUserYou": "Һеҙ уйнайһығыҙ - {{opponent}} өсөн фигура һайлағыҙ..."
+    "selectUserYou": "Һеҙ уйнайһығыҙ - {{opponent}} өсөн фигура һайлағыҙ...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Уйындағы фигура",
@@ -72,7 +73,11 @@
     "solid": "тотош",
     "hollow": "ҡыуыш",
     "green": "Йәшел",
-    "white": "Аҡ"
+    "white": "Аҡ",
+    "blue": "зәңгәр",
+    "yellow": "һары",
+    "dark": "ҡараһыу",
+    "light": "асыҡ"
   },
   "board": {
     "binary": "Икеле таҡта",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Һайлау хәүефен ҡабыҙырға"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Quarto — яһалма интеллектлы 3D стратегик өҫтәл уйыны. Кеше кешегә йәки яһалма интеллектҡа ҡаршы уйнай ала, шулай уҡ ике яһалма интеллекттың уйынын ҡарарға мөмкин. Өс ҡатмарлылыҡ кимәле бар.",
+    "ogDescription": "Quarto — яһалма интеллектлы 3D стратегик өҫтәл уйыны. Кеше кешегә йәки яһалма интеллектҡа ҡаршы уйнай ала, шулай уҡ ике яһалма интеллекттың уйынын ҡарарға мөмкин. Өс ҡатмарлылыҡ кимәле бар."
   },
   "language": {
     "label": "Тел",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} темаһы менән уйнау",
     "loadError": "Тема юҡ.",
     "loading": "Темалар йөкләнә...",
-    "empty": "Темалар юҡ."
+    "empty": "Темалар юҡ.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

@@ -57,7 +57,8 @@
     "gameWon": "{{player}} kazandı - kazanan çizgi vurgulandı",
     "selectingAI": "{{player}} oynuyor - {{opponent}} için bir taş seçiyor...",
     "selectUser": "{{player}} oynuyor - {{opponent}} için bir taş seçin...",
-    "selectUserYou": "Siz oynuyorsunuz - {{opponent}} için bir taş seçin..."
+    "selectUserYou": "Siz oynuyorsunuz - {{opponent}} için bir taş seçin...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Oyundaki taş",
@@ -72,7 +73,11 @@
     "solid": "dolu",
     "hollow": "oyuk",
     "green": "Yeşil",
-    "white": "Beyaz"
+    "white": "Beyaz",
+    "blue": "mavi",
+    "yellow": "sarı",
+    "dark": "koyu",
+    "light": "açık"
   },
   "board": {
     "binary": "İkili tahta",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} temasıyla oyna",
     "loadError": "Tema kullanılamıyor.",
     "loading": "Temalar yükleniyor...",
-    "empty": "Kullanılabilir tema yok."
+    "empty": "Kullanılabilir tema yok.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

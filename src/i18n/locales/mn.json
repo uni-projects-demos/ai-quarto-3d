@@ -57,7 +57,8 @@
     "gameWon": "{{player}} хожлоо — хожлын шугамыг тодрууллаа",
     "selectingAI": "{{player}} тоглож байна — {{opponent}}-д зориулж дүрс сонгож байна...",
     "selectUser": "{{player}} тоглож байна — {{opponent}}-д зориулж дүрс сонгоно уу...",
-    "selectUserYou": "Та тоглож байна — {{opponent}}-д зориулж дүрс сонгоно уу..."
+    "selectUserYou": "Та тоглож байна — {{opponent}}-д зориулж дүрс сонгоно уу...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Тоглож буй дүрс",
@@ -72,7 +73,11 @@
     "solid": "битүү",
     "hollow": "хөндий",
     "green": "Ногоон",
-    "white": "Цагаан"
+    "white": "Цагаан",
+    "blue": "цэнхэр",
+    "yellow": "шар",
+    "dark": "бараан",
+    "light": "цайвар"
   },
   "board": {
     "binary": "Хоёртын самбар",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Сонголтын эрсдэлийг асаах"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Quarto нь хиймэл оюун ухаантай 3D стратегийн хөлөгт тоглоом. Өөр хүн эсвэл AI-тай тоглох, AI хоорондын тоглолтыг үзэх боломжтой. Гурван хүндрэлийн түвшинтэй.",
+    "ogDescription": "Quarto нь хиймэл оюун ухаантай 3D стратегийн хөлөгт тоглоом. Өөр хүн эсвэл AI-тай тоглох, AI хоорондын тоглолтыг үзэх боломжтой. Гурван хүндрэлийн түвшинтэй."
   },
   "language": {
     "label": "Хэл",
@@ -120,6 +125,8 @@
     "playTheme": "{{theme}} загвараар тоглох",
     "loadError": "Загвар ашиглах боломжгүй.",
     "loading": "Загваруудыг ачаалж байна...",
-    "empty": "Ашиглах загвар алга."
+    "empty": "Ашиглах загвар алга.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

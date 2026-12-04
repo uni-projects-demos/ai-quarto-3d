@@ -57,7 +57,8 @@
     "gameWon": "Sa qaqa o {{player}} - sa vakatakilai na laini qaqa",
     "selectingAI": "Sa qito tiko o {{player}} - digitaka e dua na tiki me nei {{opponent}}...",
     "selectUser": "Sa qito tiko o {{player}} - Digitaka e dua na tiki me nei {{opponent}}...",
-    "selectUserYou": "O qito tiko - Digitaka e dua na tiki me nei {{opponent}}..."
+    "selectUserYou": "O qito tiko - Digitaka e dua na tiki me nei {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Tiki e qito",
@@ -72,7 +73,11 @@
     "solid": "taucoko",
     "hollow": "qara",
     "green": "Drokadroka",
-    "white": "Vula"
+    "white": "Vula",
+    "blue": "karakarawa",
+    "yellow": "dromodromo",
+    "dark": "butobuto",
+    "light": "rarama"
   },
   "board": {
     "binary": "Papa binary",
@@ -100,8 +105,8 @@
     "turnRiskOn": "Vakacuruma na rerevaki ni digidigi"
   },
   "metadata": {
-    "description": "Interactive 3D Quarto board game UI using Three.js and the Negamax version of the Minimax artificial intelligence algorithm with alpha-beta pruning. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties.",
-    "ogDescription": "Interactive 3D Quarto board game. Play user vs user, user vs AI, and AI vs AI, with easy, medium and hard AI difficulties."
+    "description": "Qito Quarto, e dua na qito ni papa 3D ni iwalewale kei na AI. Qito kei na dua tale na tamata se na AI, se sarava na AI ni rau veiqati, ena tolu na ivakatagedegede ni dredre.",
+    "ogDescription": "Qito Quarto, e dua na qito ni papa 3D ni iwalewale kei na AI. Qito kei na dua tale na tamata se na AI, se sarava na AI ni rau veiqati, ena tolu na ivakatagedegede ni dredre."
   },
   "language": {
     "label": "Vosa",
@@ -120,6 +125,8 @@
     "playTheme": "Qito ena {{theme}}",
     "loadError": "Sega ni tiko na ulutaga.",
     "loading": "Vakavodoki tiko na veika e baleta na ulutaga...",
-    "empty": "Sega ni tiko na ulutaga."
+    "empty": "Sega ni tiko na ulutaga.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

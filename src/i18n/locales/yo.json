@@ -57,7 +57,8 @@
     "gameWon": "{{player}} ṣẹ́gun - a ti ṣe ìlà ìṣẹ́gun ní kedere",
     "selectingAI": "{{player}} ń ṣeré - ń yan ẹyọ fún {{opponent}}...",
     "selectUser": "{{player}} ń ṣeré - Yan ẹyọ fún {{opponent}}...",
-    "selectUserYou": "Ìwọ ń ṣeré - Yan ẹyọ fún {{opponent}}..."
+    "selectUserYou": "Ìwọ ń ṣeré - Yan ẹyọ fún {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Ẹyọ tó wà nínú ere",
@@ -72,7 +73,11 @@
     "solid": "líle",
     "hollow": "ṣófo",
     "green": "Àwọ̀ ewé",
-    "white": "Funfun"
+    "white": "Funfun",
+    "blue": "búlúù",
+    "yellow": "ofeefee",
+    "dark": "dúdú",
+    "light": "fúyẹ́"
   },
   "board": {
     "binary": "Pátákó bínárì",
@@ -120,6 +125,8 @@
     "playTheme": "Ṣeré pẹ̀lú {{theme}}",
     "loadError": "Àkòrí kò sí.",
     "loading": "Àwọn àkòrí ń ṣíṣe àkójọpọ̀...",
-    "empty": "Kò sí àkòrí tó wà."
+    "empty": "Kò sí àkòrí tó wà.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }

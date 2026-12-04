@@ -57,7 +57,8 @@
     "gameWon": "{{player}} vinner - vinnande linje markerad",
     "selectingAI": "{{player}} spelar - väljer en pjäs åt {{opponent}}...",
     "selectUser": "{{player}} spelar - Välj en pjäs åt {{opponent}}...",
-    "selectUserYou": "Du spelar - Välj en pjäs åt {{opponent}}..."
+    "selectUserYou": "Du spelar - Välj en pjäs åt {{opponent}}...",
+    "taniwhaEvent": "Taniwha!"
   },
   "piece": {
     "inPlay": "Pjäs i spel",
@@ -72,7 +73,11 @@
     "solid": "massiv",
     "hollow": "ihålig",
     "green": "Grön",
-    "white": "Vit"
+    "white": "Vit",
+    "blue": "blå",
+    "yellow": "gul",
+    "dark": "mörk",
+    "light": "ljus"
   },
   "board": {
     "binary": "Binärt bräde",
@@ -120,6 +125,8 @@
     "playTheme": "Spela med {{theme}}",
     "loadError": "Temat är inte tillgängligt.",
     "loading": "Laddar teman...",
-    "empty": "Inga teman är tillgängliga."
+    "empty": "Inga teman är tillgängliga.",
+    "bunk": "Bunk",
+    "quake": "Quake"
   }
 }
